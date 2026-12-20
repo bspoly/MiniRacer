@@ -1,0 +1,10 @@
+{
+  "name": "mini-racer",
+  "private": true,
+  "description": "Mini Racer: a top-down racing game. The code lives in src/; MiniRacer.html is built from it.",
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/build.js --check",
+    "serve": "node .claude/serve.js"
+  }
+}

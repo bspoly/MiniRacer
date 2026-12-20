@@ -1,10 +1,2349 @@
-﻿MINI RACER — version history
+MINI RACER — version history
 ============================
 
 Play: double-click MiniRacer.html (always the latest version). Press F for fullscreen, H for controls.
 Old versions live in the "versions" folder. To go back to one, open it directly,
 or copy it over MiniRacer.html.
 
+
+v103 — 2026-10-19 — versions\v103_2026-10-19_rallycross-circuits-joker-loops-jumps-rx-cars-full-event-rx-championship.html
+--------------------------------------------------------------------------------------------------------------------------
+Group 21: a full rallycross update.
+- Four rallycross circuits: Hollowmere (a quarry in the woods), Frostvik
+  (pine forest: the winter round), Côte Rouge (red earth among the
+  vines) and Pedreira (an old granite quarry). Short laps of tarmac and
+  dirt (brown, rutted, stones everywhere: a lot less grip), with catch
+  fencing, hay bales, spectator banks on the hills and a big screen.
+  They're on the TRACKS tab and the Race tab ("Rallycross circuit") for
+  any race, but not in the Random pool.
+- The joker loop: on the rallycross circuits the joker is a route of
+  its own, round an island of hay bales (yellow lines, JOKER painted on
+  it, an arrow board where it leaves the track). Out there counts as
+  on the track. Once a race, or 10 seconds are added. (On any other
+  circuit, dressed for rallycross, it's still the marked lane.)
+- Jumps: two on each circuit, a lit ramp with marker boards. Off one,
+  the car flies (bigger, its shadow left on the ground), with hardly
+  any steering in the air; a big landing costs grip for a moment, and
+  a very big one can do a little damage. The AI ease off before them.
+- The RX cars: everyone in the same car. The RX Supercar: a short, wide
+  hatchback (roof scoop, mud flaps, a big wing), four-wheel drive, a
+  huge launch and short gearing, and a turbo four with anti-lag (bangs
+  off the throttle, flames out of the exhaust). Or the RX Lites
+  (slower, softer), or everyone in their usual GT3.
+- The handbrake: Shift (Options > Controls > Keyboard to change it),
+  X on a gamepad, or the HB button on a touch screen. It locks the rear
+  wheels: the back swings round a hairpin (a quick flick turns you ~30%
+  more), and held it scrubs off speed. The AI flick it round the
+  hairpins too. In rallycross, or in every race (Options).
+- Rallycross starts: side by side, five in a row for a heat, two rows
+  of three for a final of six, four in a row for twelve. Launch control
+  (brake and throttle together on the grid): a wider sweet spot. A jump
+  start: three seconds, or a second joker to take (the AI jump the
+  start now and then too).
+- The full event (MODES > Rallycross, Format: Full event): fifteen
+  drivers. Q1 to Q4 (or just two): heats of five, every heat timed and
+  ranked against all the others (16 points for the quickest, 15...).
+  The top twelve go to two semi-finals of six (6-5-4-3-2-1); the top
+  three of each to a six-car final (8-5-4-3-2-1), the semi winners on
+  the front row. Out early? The rest of the meeting is run without you,
+  and the final's result is yours to see. Medals: win the final, a
+  podium in it, or just reach it. ("Heats and a final", the old
+  format, is still there.)
+- The RX championship (MODES > RX championship): four meetings
+  (Hollowmere, Pedreira, Côte Rouge, and Frostvik last, in the snow on
+  studded tyres), each a heat (its result is the final's grid) and a
+  final for double points.
+- Dust and mud: the dirt throws up clouds of dust that hang in the air,
+  drift on the wind and hide the cars behind (the AI back off in
+  them). In the rain the dirt's mud: spray off the wheels, and filthy
+  cars. In the snow, powder.
+- The dirt changes over a meeting: every lap cleans up a darker line
+  through it (more grip on it, less off it), the ruts dig in (they tug
+  at the wheel), and gravel is dragged onto the tarmac after each dirt
+  stretch (less grip there).
+- The joker as strategy: your engineer calls it (take it in clear air,
+  or to jump a car you're stuck behind; who has used theirs; two laps
+  left and still to do), a TV graphic when one of the leaders takes it,
+  a gold J on the timing tower once done (an outline while it's still
+  to do), and the commentators.
+- Options > Modes > Rallycross: the format, two or four qualifying
+  heats, the venue (a rallycross circuit, any circuit dressed for it,
+  or the Race tab's), the length, the cars, the dirt, the dirt changing,
+  jumps (flat, small, big), hard landings, the joker, joker calls, jump
+  starts, dust (off, on, thick), snow, studded tyres, rain, and the
+  handbrake (off, rallycross, every race).
+
+v102 — 2026-10-07 — versions\v102_2026-10-07_online-races-app-mods-gallery-rallycross-story-chaos-hud-layout-pit-screens.html
+-----------------------------------------------------------------------------------------------------------------------------
+Group 20: big long-term projects.
+- Online races: race your friends, each on their own computer, straight
+  from browser to browser (no game server). One of you hosts (the 🌐
+  button by START on the RACE tab, or Options > Online > Online race):
+  the race runs on the host's computer, with the host's track and
+  settings, and the friends who join take the places of AI drivers
+  (by name: a friend called Cody gets Cody's car), in their own
+  colours and livery. With an online league, connecting is a room code
+  of four letters (Open a seat, tell your friend the code, they type
+  it under Join); without one, an invitation and an answer to send
+  each other by chat. Up to four friends (Options > Online). START
+  ONLINE starts it for everyone; a friend who leaves is replaced by an
+  AI driver, and if the host goes, the guests are back at the menu.
+  Built-in and generated tracks only; online, guests' tyres don't wear
+  (no pit stops for them yet), and only the host can restart.
+- Pit wall timing screens: a monitor on the pit wall by each team's
+  box, facing the pit lane: their car's position and lap (PIT while
+  it's in), its last lap (green when it was its best), its sectors in
+  purple, green and yellow, and the gap to the car ahead; now and then
+  the top four and their gaps. Options > Graphics > Pit wall screens.
+- Chaos party (MODES > Modes): six laps of a random track against
+  eleven drivers, from a reversed grid (the quickest at the back), and
+  each time the leader starts a lap the dice roll for a surprise: the
+  rain starts (or stops), a safety car for no reason at all, oil
+  dropped on a stretch ahead, or tyre gremlins (a quarter of the field,
+  maybe you, suddenly on worn tyres). Options > Modes > Chaos party:
+  in the Chaos party only or in every race, how often (now and then,
+  often, madness), and each surprise on/off (the reversed grid too).
+- HUD layout: Options > HUD > Layout. The HUD size (80% to 130%, all
+  of it), and ARRANGE THE HUD (on the pause menu, or the button there
+  in a race): every panel gets a dashed outline; drag your times and
+  the tower, the minimap, the speedo or the ticker anywhere, the mouse
+  wheel (or + and -) makes the one under the mouse bigger or smaller
+  (50% to 200%), R puts it back, Esc when you're done. The game waits
+  while you arrange it; the clicks (the tower, the minimap) move with
+  the panels, and the onboard view stays under the minimap. Presets
+  (Default, Compact, Big) and Reset the layout.
+- An installable app: from the GitHub Pages link, Mini Racer installs
+  like an app (Options > System > App > Install, or the browser's
+  menu; on an iPhone: Share, Add to Home Screen): its own icon, full
+  screen, no browser tab. And it plays offline: a copy of the game is
+  kept on the device (a new version arrives the next time it's online;
+  Play offline off deletes the copy). New files next to the game:
+  manifest.webmanifest, sw.js and the icons (tools/icons.js draws
+  them).
+- Mods (Records > Mods): a mod file (.mrmod) brings tracks, liveries
+  and helmets. Open one there, or drop it on the game's menu: its
+  tracks join your tracks (on the TRACKS tab and in the calendar), its
+  liveries and helmets are listed with a picture and a "Use this"
+  button. Each mod switches on and off (off: its tracks leave the
+  list until it's back) or is removed. Make a mod: your own tracks,
+  your livery and your helmet in one file to send to friends. Dropping
+  a replay file (.mrr) on the menu plays it. Options > System > Mods:
+  drag and drop on/off. (The format is plain JSON, described at the
+  top of the mods code, so mods can be written by hand.)
+- Community gallery (Records > Gallery): tracks, liveries and helmets
+  shared with your friends through the online league's bin (or a bin
+  of its own: Options > Online > Gallery). Publish the track you have
+  picked (one of yours), your livery or your helmet; like (♥) the
+  others' ones; Add a track to your tracks, or Use a livery or a
+  helmet. Top (by likes) or New first, a tab each for tracks, liveries
+  and helmets; ✕ takes your own down (20 each at most). Everything
+  coming down is checked first (anyone can write to a bin). Options:
+  the gallery on/off, its bin, hide the ones nobody has liked yet.
+- Rallycross (MODES > Modes): a weekend of heats and a final against
+  eleven drivers, on a circuit dressed for it: three stretches of the
+  lap are dirt (brown and rutted, a lot less grip, for everyone; the
+  AI brake earlier for it), and the joker, a lane marked in yellow
+  down one side of a straight: slow (120 km/h at most in it) but
+  compulsory, once a race, or 10 seconds are added (the AI pick their
+  own lap for it; you're reminded on the last lap). Points from every
+  race; the final's grid is the points table and the final scores
+  double. Snow falls here, and only here: white ground, falling
+  flakes, less grip everywhere. Options > Modes > Rallycross: the
+  track (random, or the Race tab's), one or two heats, the length, how
+  loose the dirt is, the joker on/off, snow (never, sometimes, always).
+- The story (MODES > Story): you and your friends, Tia, Cody, Billy,
+  Ryan and Julian, as rookies through your first season, in eight
+  chapters: Rookies (Green Valley), Cody's bet (beat him, or buy
+  dinner all week), Billy's dare (his home streets, at night), Bad
+  blood (Julian), Rain dance (Ryan in the wet at Silverstone), Friends
+  first (you or Tia for next year's drive), From the back (Spa, from
+  last) and The decider (Suzuka: you, Ryan and Julian for the title).
+  Before each chapter, a story card: who says what, with their
+  helmets; after it, how it went, win or lose. A medal opens the next
+  chapter. Options > Modes > Story: the story cards on/off, chapters
+  unlocked as you go or all open, the other drivers easier or harder
+  than written.
+- (#189, replays saved to a file, was done back in v70.)
+
+v101 — 2026-10-07 — versions\v101_2026-10-07_drift-gymkhana-pursuit-tips-co-op-headlights-time-of-day-replay-shake-rain-beads-billboards.html
+---------------------------------------------------------------------------------------------------------------------------------------------
+Group 19: niche modes and extras.
+- Drift (MODES > Modes): a car park in town all to yourself (The Drift
+  Pad: an open square of tarmac, walled all round, parking bays round
+  the edge) and the clock running. Points while the car is sideways:
+  the bigger the angle (35° and up) and the faster, the more; nose-out
+  slides and slow donuts hardly count. Flick from one big slide into
+  one the other way without straightening up and the combo climbs (×2
+  up to ×5); half a second straight banks the drift, and eight seconds
+  of linking banks it too (a fresh combo from there). Touch a wall or
+  spin, and the drift you were on is lost. Round the two painted
+  circles: double points. The drift panel (top left): the score, the
+  drift you're on, the combo, the time left and an angle gauge.
+  Medals by the score (more time, higher scores). Traction control is
+  off for it. Options > Modes > Drift: the run's length (1, 1.5, 2 or
+  3 minutes), the tyres (grippy / loose / very loose: how easily the
+  rear lets go on the throttle), the angle gauge on/off.
+- Gymkhana (MODES > Modes): a cone course in a car park (The Car
+  Park), against the clock. It snakes up the car park in three rows:
+  through the gates (two cones) in order, round the slalom cones on the
+  side the arrows show, a full circle round each orange drum, and stop
+  dead in the box at the end to stop the clock. Cones get knocked over
+  (and slide away); each one adds seconds; a gate or a drum missed
+  adds 10s, a slalom cone 5s. The next one glows, and a yellow arrow by
+  your car points to it. Medals by the time (from the course's length
+  and its drums). Options > Modes > Gymkhana: the course (always the
+  same one, a new one every day, or a new one every go), the penalty
+  for a cone (+1, +2 or +5 seconds), the arrow on/off. Your best on
+  the fixed course and on today's is kept.
+- Pursuit (MODES > Modes): one car up the road from you, on the track
+  picked on the Race tab, and a clock running down. Catch it (draw
+  alongside, or get past) and the clock gets more time, and the next
+  car is already up the road ahead (the friends first: Tia, Cody...),
+  each a little quicker than the last, at your difficulty. A ring marks
+  the car you're after; the panel shows the clock, the catches and how
+  far up the road it is. Gold for six, silver for four, bronze for
+  two. Options > Modes > Pursuit: the gap (close / medium / far), the
+  time to start with (30/45/60s), the time for a catch (+10/15/20s),
+  how much quicker each one is.
+- Call the podium (spectating): before a race you watch, the grid comes
+  up and you pick who'll finish 1st, 2nd and 3rd (click them in order,
+  or press their grid numbers; Enter locks it in, Esc: no tip). The race
+  waits on the grid. Points only, nothing else at stake: 5 for each one
+  in exactly the right place, 2 for one on the podium in another place,
+  10 more for all three spot on; with the odds on, a long shot from the
+  back of the grid is worth up to three times as much as the
+  pole-sitter (each driver's odds on the pick screen). Your picks wear
+  ①②③ on the timing tower and on their name tags; the points come at
+  the flag. Records > Tipster: races tipped, points, points a race,
+  best race, all three spot on, and the recent tips. Options > Modes >
+  Spectating: off / on / on with odds.
+- Endurance co-op (Rules > Race weekend > Endurance > Your co-driver:
+  "An AI teammate"; off to start with): with driver swaps on, your
+  co-driver is a real teammate who drives your car through their
+  stints, the camera staying on it. The car changes hands at the stops
+  as the swaps say: you bring it in and they take it out of the box;
+  they bring it in when the tyres or the fuel say so (or to serve a
+  penalty), and it's yours again, the autopilot taking you out of the
+  box. While they drive, your car handles like an AI car (they hold
+  their line), they pick the tyres at their stops, and the space bar
+  speeds their stint up (x4). Their laps aren't your lap records; a
+  banner at the top says who's driving. Also: their pace (steady /
+  like the field / quick) and who starts (you / your co-driver).
+- Headlights at night (Rules > Race weekend > At night): limited
+  headlights in the endurance races' nights (or every night, or never:
+  Headlight range): a shorter beam, so you only see the road a little
+  way ahead; the lamp posts and the minimap help. And lamps that fade
+  with damage: a knock to a front corner dims that side's lamp, a
+  harder one sets it flickering, a big one puts it out, and the beam
+  swings over to the lamp that's left (fixed at the next stop, with the
+  rest of the damage). Your engineer tells you when one's damaged or
+  gone. In the dark, the AI ease off a little on one lamp, or none.
+- Time of day (Rules > Weather > Time of day: as chosen / random, in
+  daylight / random, any time): every race at a random time of day,
+  rolled each race: dawn, the morning, midday, the afternoon, the
+  sunset (or the night too). The sun is where it would be at that
+  hour (the shadows, the light, the scenery painted for it, the air
+  temperature), and the time is given with the date at the start
+  ("Autumn · 7 Oct · Morning · 09:35"). A dry sky only (rain and fog
+  keep their own light); not the endurance races (their own day into
+  night), the night races or a calendar round with its own time.
+- Replay camera shake (Options > Replays > Camera: off / subtle /
+  strong): following a car in a replay, the camera feels its ride: a
+  buzz over the kerbs (more on the rumble strips), a jolt on the bumpy
+  stretches, a rattle through the gravel and the grass, and a thump
+  when it hits something. Options > Camera > Camera shake scales it,
+  as when you drive.
+- Rain on the cars (Options > Graphics > Cars, on/off): in the rain,
+  drops gather on the bodywork (each with its glint); at speed they
+  streak back along the body, and when the rain stops they dry off,
+  quicker on the move. With showers on, only the cars where it's
+  raining get wet.
+- Friends' billboards (Options > Graphics > Scenery: off / big
+  billboards / every board): big hoardings on the grass beyond the
+  barriers down the straights (a few on every track, clear of the
+  trees and the buildings), each an ad for a friend's business: TIA
+  RACING, CODY'S GARAGE, BILLY'S BURGERS, RYAN MOTORS, JULIAN ENERGY,
+  TIA'S PIZZA... and yours, by your name in Options > Profile. Lit up
+  at night. Every board: the little boards on the barriers carry the
+  names too. The same ads on a track every time.
+
+v100 — 2026-10-06 — versions\v100_2026-10-06_brake-dust-smoke-blur-gravel-paddock-camping-drones-decorations-night-sky-boats-trains-planes-banners.html
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+Group 18: scenery polish.
+- Brake dust (Options > Graphics > Cars, on/off): each car's brakes
+  leave their own dust on its wheels and down its flanks, building up
+  through a stint with the hard stops (hot brakes, more of it): pale
+  grey and not much of it from the carbon-ceramics (Ferrari- and
+  Porsche-style), lots and near black from the Bentley-style's big
+  steel discs, dark grey (Mercedes-style), brown (BMW-style). Puffs of
+  it fly off the front wheels in the big stops; a tyre change cleans
+  the wheels (the fronts only: half of it).
+- Tyre smoke (Options > Graphics > Cars): white, each car its own (a
+  shade per model: warm white, cool white, grey, white, blue-white),
+  or the car's own colour, like a drift car.
+- Motion blur (Options > Graphics > Cars: off / low / high, off to
+  start with): fast cars smear back along their path, a few fading
+  copies behind each, longer the faster it goes.
+- Gravel on the track (Rules > Tracks: off / just the look / less
+  grip): a car that runs wide through a gravel trap (or the sand)
+  drags stones back onto the track where it rejoins, a trail of them.
+  Less grip on the stones, and for a corner or two on tyres that
+  picked them up (the AI lift a little there); the cars going over
+  them sweep them off the line (a couple of laps with a full field, a
+  few minutes at most). The marshals nearby wave the slippery-surface
+  flag while there's a lot of it, and the ticker says who did it.
+- Paddock and campsites (Options > Graphics > Scenery: off / endurance
+  races / every race): the teams' motorhomes behind the garages, a
+  stripe and an awning in the team's colours, with people strolling
+  between them; and fans camping out round the circuit for the long
+  race, each campsite in its own field (a clearing, among the trees):
+  dome and ridge tents, caravans with their awnings out, camper vans,
+  cars, national flags streaming in the wind, a campfire with its
+  smoke drifting downwind, and the campers milling about (some sat
+  round the fire). At night the fires glow and light up the field,
+  and there are lanterns in the tents.
+- Team banners (Options > Graphics > Scenery, on/off): each garage's
+  roof in its drivers' colours with their numbers, their flags out
+  front, the team's stand on the pit wall (with the engineers); and
+  fans' banners over the front of the main grandstand ("GO TIA!"),
+  yours among them.
+- Camera drones (Options > Graphics > Scenery, on/off; scenery only,
+  no helicopter): three of them over the race, with their shadows on
+  the ground: one with the leader (over the front row before the
+  start, the winner after the flag), one down the grid and then over
+  the start line, one over the closest fight near the camera. Props
+  spinning, the camera under the nose; red and green lights and a
+  white strobe at night.
+- Decorations (Options > Graphics > Scenery: off / for the time of
+  year / winter lights / Halloween / summer festival). For the time of
+  year (the race's date: Rules > Seasons): Halloween from mid-October,
+  winter lights from the end of November to early January, a summer
+  festival from midsummer to the end of August (in the south, the
+  festival in their summer). No snow. Winter lights: strings of
+  twinkling lights along the stands and the pit wall, decorated
+  Christmas trees by the stands. Halloween: pumpkins glowing along the
+  barriers, on the stands and by the campfires, orange and purple
+  bunting, the street lamps orange (floodlights violet), and at night
+  bats round the lamps and the odd ghost drifting over the infield.
+  Summer festival: bunting everywhere, a stage behind the main stand
+  (or, with no room there, near the start line) with a crowd dancing
+  in front of it (its lights sweeping out over
+  them at night), food trucks by the stands, hot-air balloons drifting
+  over on the wind (the burner flaring now and then), and fireworks
+  at night.
+- Moving scenery (Options > Graphics > Scenery, on/off): boats on the
+  water (motorboats with their wakes, sailing boats, yachts, rowing
+  boats on Maple Ridge's lake), round the lagoons and harbours and
+  across the open sea; a railway line on the tracks with room for one
+  (straight across the open ground round the circuit, through the
+  trees if it must), with a passenger train or a freight train every
+  minute or two; and a plane coming in low to land now and then, the
+  same way each time at each track, its shadow sweeping over the
+  circuit.
+- Night sky (Options > Graphics > Scenery, on/off): at night, the
+  stars reflected in the water (twinkling; not in the rain),
+  airliners' lights crossing high overhead (red, green, the strobes),
+  and fireworks over the city (the street circuits, and the summer
+  festival), each burst lighting up the ground, with a distant thump.
+- Lit-up night details (Options > Graphics > Scenery, on/off): the
+  advertising boards lit up (each casting light in its own colours),
+  the big wheel's lights chasing round its rim and its gondolas
+  glowing (Suzuka, Marina Nights), and the city's warm glow, its lit
+  windows and the red lights blinking on the tall towers. Boats and
+  trains have their lights on too, and the plane its landing lights.
+- All of the scenery is drawn live over the track's picture (nothing
+  new to build when a track loads), only where the camera can see:
+  about a fifth of a millisecond a frame with it all on.
+
+v99 — 2026-10-06 — versions\v99_2026-10-06_commentator-stats-pit-radio-tips-settings-codes-quick-race-favourites-fps-resolution-track-cache.html
+------------------------------------------------------------------------------------------------------------------------------------------------
+Group 17: quality of life.
+- Commentator stats (Options > Commentary > Stats: off / now and then /
+  lots): the commentators quote the numbers from your races (📊 in the
+  ticker too, so it works with the voices off): the polesitter's wins
+  here, who won here last time, your record here, the race lap record
+  and who holds it (and when it falls: "A new lap record here!"), the
+  winner's wins here and in all, laps led, places gained and overtakes
+  today, the championship gaps. Lots: more often, plus your record
+  against a driver who passes you (or whom you pass), the changes of
+  lead and a half-distance summary. Every race adds to the book.
+- Pit wall radio (Options > Commentary > AI radio): the other teams'
+  radio as the TV feed plays it, both sides, the engineer and the
+  driver: "Box, box." "Copy." The pit calls (the moment a team decides
+  to bring its car in: tyres, the undercut, the safety car, the rain,
+  repairs, a penalty to serve), push and defend in a close fight
+  (or "they're on fresher tyres, let them go"), staying out on old
+  tyres, saving fuel, penalties, a fastest lap, the win, a failure.
+  The TV feed picks the interesting ones: the front of the field, the
+  cars around you or the camera, your rival, your teammate. In the
+  ticker, or a TEAM RADIO box (bottom left, with a waveform as each
+  line plays), or read out too, in two more voices. How often: now
+  and then / often. Radio crackle (on/off): a burst of static at the
+  start and the end of every radio message, yours included.
+- Loading tips (Options > System > Loading): press START (or Next
+  round, a career race, resume a championship) and a tip comes up
+  straight away, with the track loading behind it (instead of the
+  screen freezing for a second); then the track, the weather and the
+  laps. The tip suits what's coming: the rain, the night, an endurance
+  race, a standing or rolling start, qualifying, tyre wear and
+  compounds, a championship, a career; the key tips name your own
+  keys (none on a touch screen). About 55 tips; the last 20 shown don't
+  come round again too soon. While it loads (a couple of seconds at
+  least; any key or a click skips it once the track is ready), until
+  you press a key, or off.
+- Export and import settings (Options > System > Settings): your
+  settings as a code (MRS1-…, about 2,000 characters: paste it into
+  Mini Racer in another browser, or send it to a friend so they can race
+  with your rules) or as a file (.mrset). Both ways you tick the parts:
+  you and your car, the rules, the race setup, car setups, graphics,
+  sound and commentary, HUD and camera, controls and assists (your keys
+  too), everything else. Importing shows what would change, part by
+  part ("Laps: 9 → 3"), before anything does; only sane values get in.
+- Favourite tracks: a ☆ on every track in the TRACKS tab (click it, or
+  press S; or the ★ Favourite button by Race here). Your favourites are
+  listed first, or just them ("Show favourites only"); a ★ by the name
+  on the Race tab. Rules > Tracks > Random track: a Random track (and a
+  championship in random order) can come from every track, your
+  favourites (your own tracks too), the real circuits or the made-up
+  ones.
+- Quick race (⚡ QUICK by START on the Race tab, or Q): the dice pick
+  the track, the weather and the time of day, the car, the length, the
+  field, the start and the way round, within the ranges in Options >
+  Quick race (tracks: any, your favourites, the real circuits, the
+  made-up ones or your own; length from sprints to 10 laps; a few
+  rivals to lots; rain never / now and then / often; daytime / any
+  time / night often; your car or any; reverse layouts; standing,
+  rolling or either; your AI difficulty or any), and it's straight to
+  the grid (no practice, no qualifying; a different track from last
+  time). Your own race settings are only borrowed: they're back when
+  you return to the menu. On the results: ⚡ Another (Q).
+- Frame rate overlay (Options > System > Performance, or F3 anywhere,
+  rebindable): a corner panel with the frame rate; Full adds a graph of
+  the last 120 frames (lines at 60 and 30 fps), how long the game's
+  steps and the drawing take, the steps a frame, the cars, the quality,
+  the resolution and the canvas size. Any corner.
+- Resolution (Options > Graphics > Quality: 100% / 85% / 70% / 50% /
+  Auto): the track and the cars are drawn with fewer pixels and scaled
+  up to the screen, with the HUD and the menus drawn over them at full
+  resolution, so the text stays sharp. Much quicker on a slow computer
+  or a phone. Auto: full resolution until the frames start coming late,
+  then down a step at a time (as far as 50%), and back up when there's
+  room. (Photo mode is always at full resolution.)
+- Track cache (Options > System > Performance > Keep tracks in memory:
+  off / the last 2 / the last 4): the tracks you've loaded stay in
+  memory (the track's picture, its surface map, its shape, the scenery,
+  the pit lane, the corners...), so loading one again is instant
+  instead of a second or so (Monza: 1.1 s → 0.02 s): back to the menu
+  after a race, browsing the TRACKS tab, the next round on a track
+  you've just raced, a quick race on a track from earlier. Kept per
+  way round, mirror, light (a sunset is a different picture) and the
+  settings that change how a track is built. Off to start with on a
+  phone or a tablet.
+- Less memory: the track's surface map now takes one byte a pixel
+  instead of four (Spa and Monza: about 50 MB less).
+(172, the menu news ticker, was already done in v75.)
+
+v98 — 2026-10-06 — versions\v98_2026-10-06_starts-weaving-double-file-late-sc-clutch-anti-stall-practice-starts-blue-flags-mind-games-rain-trains-onboard.html
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Group 16: starts and restarts.
+- Tyre weaving (Rules > Starts > Formation): behind the pace car or the
+  safety car, steer from side to side to scrub heat into cold tyres (a
+  🔥 by the tyre temperature while it works; a tip when your tyres are
+  cold). The AI drivers weave too, when nobody is alongside and not on
+  the run to the green. With cold tyres (blankets off) a weaving car gets
+  into the window on the formation lap; one that doesn't, not quite.
+- Double-file restarts (Rules > Starts > Restarts; on in the Arcade
+  preset): on the safety car's last lap the field forms up two by two,
+  the leader on the left, each car holding station on the one two places
+  ahead and never edging past the one beside it (the safety car stays
+  out long enough for them to form up). You're told which side to take
+  (and told again while you're on the wrong one). Then the restart as
+  usual, side by side into the first corner.
+- A late safety car (Rules > Starts > Restarts): with two laps or fewer
+  to go, the safety car comes in this lap whatever (the lapped cars stay
+  where they are), so instead of finishing behind it there's a sprint to
+  the flag. Overtime (the Arcade preset): if the leader still starts the
+  last lap behind the safety car or under a full course yellow, the race
+  goes on another lap for a green-flag finish (up to 3). Or the old way:
+  finish behind it.
+- Clutch starts (Rules > Starts > Launch): on the grid at a standing
+  start, hold the brake (the clutch) and the throttle together to rev
+  the engine (gamepad: LT + RT) — a rev meter under the start lights,
+  and you hear it. Keep the needle in the green band and let go of the
+  brake as the lights go out: perfect = a flying start (about a car and
+  a half up on an ordinary one after 1.5 s), in the band = a good one,
+  too many revs = wheelspin and smoke, too few = it bogs down. Letting go
+  before the lights go out is a jump start. Or just the throttle after
+  the lights, as before.
+- Anti-stall (Rules > Starts > Launch): let the clutch out with the revs
+  at the very bottom of the meter and the engine stalls. On: the
+  anti-stall catches it (about a second lost). Off (the Realistic
+  preset): it dies — lift off the throttle and press it again to fire it
+  back up. AI bad starts (Never / Now and then / Often): an AI driver can
+  bog down off the line, or even stall (rookies and hotheads most of
+  all, veterans hardly ever); the commentators notice.
+- Practice starts (MODES > Modes): just you on the grid of the track
+  picked on the Race tab — five red lights, then go. You get your
+  reaction time, the launch (perfect / good / wheelspin / bogged / stall
+  / ordinary) and the time from lights out to 100 km/h, with a medal,
+  and your best is saved. R (or Retry) for another go.
+- Blue flag penalties (Rules > Penalties > Blue flags): a lapped car that
+  holds up the car lapping it (the blue flag from the same car for 5
+  seconds on end) is warned; 5 seconds more and it's a penalty (5 s,
+  10 s or a drive-through; or warnings only, or off). You too: a warning
+  flash and a word from your engineer first. A warned stubborn
+  backmarker mostly gives in; a defiant one carries on, and pays for it.
+- AI mind games (Rules > AI drivers > Racecraft: off / now and then /
+  often): before diving up the inside, an AI driver may sell a dummy —
+  pulling out to the outside of the car ahead for a moment, then darting
+  the other way, late on the brakes. An AI defender who covers the
+  dummy leaves the inside open. Late brakers and veterans love it,
+  rookies hardly ever. The commentators call it.
+- Trains in the rain (Rules > AI drivers > Racecraft): on a wet track
+  the AI drivers tuck into the tyre tracks of the car ahead and sit a
+  little further back in its spray, so they form long trains. Rain
+  masters still go round, as does anyone with a grudge, in the drop
+  zone, or stuck for 9 seconds behind a clearly slower car. Long trains
+  get a "train in the spray" call. (In a 12-car wet race: trains twice
+  as long on average, fewer changes of order, fewer crashes.)
+- Onboard mini-view (Options > HUD > Onboard): a small picture-in-picture
+  camera on the car you're fighting with — the closest one within 1.5
+  seconds, ahead or behind (or always the car ahead, or behind) — riding
+  along just behind it and turned with it, with its position and the gap
+  (▲ ahead of you, ▼ behind). It holds a car for a few seconds before it
+  switches, and hides when nobody is close. Three sizes; under the map,
+  or on the left above the ticker. Watching a race: on the car you follow.
+
+v97 — 2026-10-04 — versions\v97_2026-10-04_points-grid-penalties-parc-ferme-transfers-rookies-calendar-budget-cap-test-days-grudges-learner.html
+------------------------------------------------------------------------------------------------------------------------------------------------
+Group 15: championship systems.
+- Points system (Rules > Championship > Points): F1 (25-18-15...), F1
+  2003-09 (10-8-6...), F1 1991-2002 (10-6-4...), IndyCar (50-40-35...),
+  MotoGP (25-20-16...), Everyone scores (one point a car for the winner,
+  down to 1 for last), or Custom: type in your own. A championship keeps
+  the system it started with. Sprints still pay 8 to 1.
+- Tie-breakers: level on points, who goes ahead in the table: countback
+  (the most wins, then the most second places...), the best recent
+  result, or head to head (who finished ahead more often).
+- Grid penalties (Rules > Championship): in a championship, causing a
+  crash that puts someone out of the race, or retiring with a penalty
+  still to serve, means places dropped on the next round's grid (3, 5 or
+  10). The AI get them too. Engine changes: your engine now lasts from
+  round to round (its wear); when one lets go, or yours is worn out at
+  the start of a weekend, a new one goes in, for 5 or 10 places. They're
+  said when it happens, listed on the results ("Next round: ..."), on the
+  qualifying sheet, and at the start.
+- Parc fermé (Rules > Championship): once qualifying is over, the setup
+  is frozen for the race (the brake bias and tyre pressures can still be
+  changed). Locked: changes are refused. Or "changes cost a drive-
+  through": change it on the grid anyway, and serve a drive-through.
+- The paddock: transfers (Rules > Championship > The paddock). The teams
+  now last from one championship to the next (your teammate stays with
+  you). When a championship ends, the transfer window opens: drivers who
+  did better than their car move up to a better team, swapping seats
+  with someone who did worse; a veteran or two retires and a rookie takes
+  the seat (twenty new drivers waiting for their debut; the friends never
+  retire). A few moves or lots. The "silly season" screen shows who went
+  where, and it's in the news. Off: new teams every championship, as
+  before.
+- Rookie of the year: drivers in their first championship are rookies
+  (🔰 in the championship table; you too, in your first). When it ends,
+  the best of them is the rookie of the year (a new achievement if it's
+  you, and the hall of fame).
+- Records > Paddock: the teams as they stand, the last transfer window,
+  the rookies of the year, and who has retired.
+- Records > Grudges: who's angry with whom right now and how angry (this
+  championship's grudges, and the drivers who remember you), with why
+  and where ("a big hit at Druids · Brands Hatch, lap 3"), and the list
+  of recent run-ins behind them.
+- Calendar builder: in your own championship calendar, every round can
+  have its own time of day (day, dawn, sunset, night) and weather (dry,
+  rain, changeable, fog): click them, or T and W. "Any" follows the
+  Weather setting. Rain at night works too.
+- Budget cap (Rules > Career > Budget): a spending limit for each career
+  season, for the upgrades and crash repairs together (it grows as you
+  move up). Repair bills after every race: a dented nose is cheap, a
+  wreck is not (in a team's car the team pays). Go over the cap and it's
+  a fine (twice the overspend) or points docked. The cap and what's spent
+  are on the CAREER tab; the bills on the results.
+- Test days (Rules > Career > Testing): one halfway through a career
+  season, or one before every round. TEST DAY on the CAREER tab: a day at
+  the next round's circuit on your own. 1: your car as it is; 2-5: one
+  more level of the engine, brakes, aero or tyres, before you buy it. The
+  best lap in each is compared on screen (a lap where you switched
+  doesn't count), and the CAREER tab shows what the day found. Not for
+  your lap records. 5 or 10 laps, or until you stop.
+- The learner (Options > Time trial): a ghost that learns your line (🧠,
+  orange). From your second lap it drives the quickest bits of all your
+  clean laps so far (20 mini-sectors to a lap), stitched into one lap: a
+  little slower than that at first, a little quicker with every lap you
+  do, until it's just ahead of your best possible lap. Its time is top
+  left, and your lap's gap to it at the line. How fast it learns, and its
+  colour, can be changed.
+- Options pages: a long description now opens upwards over the list
+  instead of running off the bottom, and the list of pages squeezes up
+  so the last one never sits under the presets.
+- Fixes: the first race after loading the game, if there was no
+  qualifying, could leave the AI cars stuck on the grid (the time of day
+  was worked out before the race clock had started, which broke the AI's
+  tyre pressures; from v96). Your season rival is never your own
+  teammate. The XP on the results sits by the buttons now.
+
+v96 — 2026-10-04 — versions\v96_2026-10-04_wind-seasons-real-sun-mist-storms-puddles-hazards-pit-lanes.html
+-----------------------------------------------------------------------------------------------------------
+Group 14: weather, the sky, the seasons and the pit lanes.
+- Pit lanes (Rules > Tracks > Pit lanes: Per circuit): every pit lane has
+  its own speed limit: 60 km/h on the street circuits, Brands Hatch and
+  Bathurst; 100 on the long fast ones (Green Valley, Desert Loop, Maple
+  Ridge, Monza, Spa, Bahrain); 80 elsewhere. The street circuits have
+  narrow single-file lanes. On the made-up circuits the lane is its own
+  length (an early way in or a long way out) wherever it fits beside the
+  track: Desert Loop, Harbour Point, Maple Ridge, Jeddah and Marina Nights
+  have new ones. The limit is on the Tracks tab and said at the start.
+  All the same: 110 km/h and the standard lane, as before.
+- Trackside hazards (Rules > Tracks > Hazards): now and then something
+  strays onto the circuit, to suit the place: ducks and ducklings
+  waddling across, a deer bounding over in the autumn woods, a hare or a
+  fox, seagulls landing by the sea, a tumbleweed rolling over the desert,
+  a plastic bag blowing across a street circuit, a dog on the loose. The
+  marshals wave a yellow flag and the AI drivers lift and steer round.
+  The animals always get away. A bag can catch on a car's nose (a little
+  less top speed until it blows off: pull out of the tow), and a
+  tumbleweed bursts if it's hit. Animals can be turned off.
+- Wind (Rules > Weather > Wind): every race has its own wind, from calm
+  to blustery, drifting and gusting. Into a headwind the cars top out
+  lower but stop sooner; with it behind them they're quicker and need to
+  brake earlier; a tow is worth more into the wind; a gust across the
+  track gives a nudge sideways at speed. Windsocks by the marshal posts,
+  an arrow and the speed in the corner of the minimap (yellow in a gust),
+  and the showers, sand and leaves drift with it. Not in time trials.
+- Seasons (Rules > Weather > Seasons): every race has a date. A
+  championship runs from March to November; a single race is on today's
+  date (or Random, or always one season). The scenery changes through
+  the year: blossom and fresh grass in spring, dry grass in summer,
+  autumn colours and fallen leaves, bare trees in winter (never snow).
+  So do the air and track temperatures and the chance of rain (wetter in
+  spring and autumn, fewer showers in summer, fog in the cold months).
+  The date is on the Race tab and in the race feed. At Bathurst the
+  seasons are the other way round.
+- Morning mist (Rules > Weather > Mist): a dawn race starts with banks of
+  mist in the low ground and over the water, drifting on the breeze and
+  burning off by about half distance. In a bank the world goes milky and
+  the AI ease off a touch.
+- Heat haze on hot days (Options > Graphics > Heat haze): not just the
+  desert any more. It builds as the track heats up through the afternoon
+  (sunny races now get warmer as they go on), fades under cloud, and
+  there's none at night, in the rain or at dusk. Desert only: as before.
+- Thunderstorms (Rules > Weather > Storms): a race with rain in it can
+  bring a storm (more often in summer): lightning flashes (a bolt if it's
+  close) and thunder after them, later and quieter the further away the
+  strike (three seconds to a kilometre). "With red flags": a strike right
+  by the circuit stops the race. Options > Graphics > Lightning: Gentle
+  for a soft glow instead of bright flickering flashes.
+- Puddles and aquaplaning (Rules > Weather > Standing water): in the rain,
+  water collects in the dips and along the edges here and there. Dark,
+  shiny puddles grow while it rains and shrink after it stops (slower
+  than the track dries), with raindrops landing in them. Hit one at
+  speed and you aquaplane: the grip goes, the steering goes light, a
+  sheet of spray (AQUAPLANING on the speedometer). Wets cope best, slicks
+  worst. Your engineer warns you; the AI lift through the deep ones and
+  now and then one spins.
+- Leaves and dust (Options > Graphics > Leaves and dust): bits blowing
+  across the track on the wind, to suit the place and the time of year:
+  autumn leaves, spring blossom petals, a few green leaves in summer,
+  dust off dry ground, litter on the street circuits. The cars stir
+  them up as they pass.
+- The real sun (Options > Graphics > Sun): the sun is where it really
+  would be, for each circuit's latitude (north is up the map), the date
+  and the time of day. A sunny race runs through the early afternoon; a
+  sunset race into the dusk, with the sun setting in the west (further
+  north in summer); a dawn race from first light. The shadows of the
+  cars, trees, buildings, grandstands and the big wheel fall away from
+  it (long ones in winter and at dusk), the hills are lit from its side,
+  and the golden glow comes from where it sets. Heading straight into a
+  low sun: glare. Classic: the old sun, always from the top left.
+
+v95 — 2026-10-04 — versions\v95_2026-10-04_beat-my-time-hot-seat-personal-bests-collectible-liveries-helmet-designer.html
+-------------------------------------------------------------------------------------------------------------------------
+- "Beat my time" links: after a time trial lap, G now copies a message
+  with a link to the game that carries your ghost ("Beat my 22.30s at
+  Harbour Point..."). A friend who opens it gets the challenge: your ghost
+  on the track, your time to beat. Beat it and you're told so, then G
+  sends your time back. Also on Records > Friends (🔗 for the track on
+  show). Until the game is online, the code inside the message works in
+  Records > Friends > Add a code.
+- Hot seat (MODES > Party): 2 to 8 friends take turns on this computer.
+  Each driver gets a few laps of time trial on the same track and car
+  (in their own name and colour), and the best lap wins. Between turns
+  it says whose go it is and the time to beat; the leader's ghost races
+  with you. No restarts: Esc ends your turn. Choose the track, layout,
+  laps a turn, turns each, car, weather and the ghost. Results with a
+  📸 picture; their laps don't go into your own lap records.
+- Personal bests (Records): your best lap on every track (both ways) and
+  your wins there, plus your records: most overtakes in a race, biggest
+  comeback, biggest winning margin, most laps led, top speed, biggest
+  field beaten, most points in a championship, longest race, quickest
+  reaction, longest winning streak, most wins at one track, beat-my-time
+  challenges won, and the last hot seat sessions. A new record gets a
+  toast.
+- Collectible liveries: ten new patterns, each collected with an
+  achievement: Starry night (Night rider), Raindrops (Singing in the
+  rain), Laurels (Champion), Spectre (Ghostbuster), Purple sector (Purple
+  patch), Speed lines (Lightning reflexes), Globetrotter (Tourist), Crown
+  (Total domination), Shark (Overtaker), Hat-trick (Hat-trick). The
+  livery editor shows the collection (hover a pattern for its name), and
+  Records > Achievements shows which achievement brings which livery.
+  Options > Profile > Livery rewards can still unlock everything.
+- Helmet designer (Garage): shell and design colours, 10 designs
+  (stripe, halves, stars, flames, chequers, ring, lightning, arrow,
+  dots, plain), 6 visors (gold, iridium, rainbow...) and your number on
+  it. Your helmet shows in Records > Drivers (you're on that page now,
+  with your career in numbers), the interviews, on the podium, through
+  your windscreen, on the race card, and in your photos (a new photo
+  stamp with your helmet, name, track and date: Options > Graphics >
+  Photos). The AI drivers have a helmet design each too.
+- Fixes: 🎲 Random in the livery editor no longer picks a locked
+  pattern. Achievements page rows no longer overlap.
+
+v94 — 2026-10-04 — versions\v94_2026-10-04_race-card-championship-picture-season-reel-recap-video-friends-board.html
+--------------------------------------------------------------------------------------------------------------------
+- Race card: "📸 Card" on the results puts your race on a picture: the
+  result, your car and helmet, grid to finish, best lap, race time,
+  overtakes, top speed, reaction, pit stops, contact and your position lap
+  by lap. Save it as a PNG, copy it (to paste into a chat) or share it
+  (on a phone).
+- Championship picture: "📸 Picture" on the championship results: the
+  standings (with each driver's wins), the champion or leader with their
+  helmet and car, and every round's winner. Works mid-season too.
+- Season highlights reel: after every round of a championship (or career
+  season) the best moments of the race are kept: the finish, big crashes,
+  lead changes, your overtakes (penalties left out). Watch them back to
+  back from the final results (🎬 Reel) or Records > Season reel: a title
+  card, every round with a caption, then the standings. It has a tune of
+  its own. Options > Replays: on/off, 1-4 moments per round.
+- Season recap video: "● Record a video" plays the reel and saves it as a
+  .webm video, with the music (Chrome or Edge).
+- Friends' leaderboard (Records > Friends): you against your friends,
+  from their ghost codes and the new times codes ("📋 Share my times": your
+  best lap on every track, in one short code). Who holds the most tracks,
+  and the order on each one; click a friend's ghost to race it. "Add a
+  code" takes any code, even pasted inside a message or a link. Friends'
+  times show on Records > Leaderboard too (Options > Online > Friends).
+- Options: HUD > Results (the picture buttons), Replays > Season reel.
+
+v93 — 2026-10-04 — versions\v93_2026-10-04_mirror-night-stint-king-of-the-hill-survival-sprint-series.html
+----------------------------------------------------------------------------------------------------------
+- Mirror mode (Rules > Tracks > Layouts): every circuit flipped left to
+  right, scenery and all: the left-handers become right-handers, and the
+  pits change sides. Lap records and ghosts are kept apart ("Mirror").
+  Not in challenges, and not at Bahrain or Monte Carlo (their scenery is
+  drawn from the real map).
+- New in MODES, a "Modes" section:
+  - The night stint: ten minutes of an endurance race at Bathurst in the
+    dark, from tenth on a grid of fourteen.
+  - King of the hill: eight laps of Harbour Point; what counts is how long
+    you lead, not where you finish.
+  - Survival: a race that never ends at Silverstone. The others get a
+    little quicker every lap; finish a lap in last place and you're out.
+  - The sprint series: a championship in a hurry, four 3-lap sprints on
+    random tracks. The title decides the medal, and your own saved
+    championship is left alone.
+
+v92 — 2026-09-28 — versions\v92_2026-09-28_weekly-league-challenges-last-lap-scenarios.html
+-------------------------------------------------------------------------------------------
+- The weekly league (MODES): a new hot lap every Monday, the same for
+  everyone (a track, a layout, the weather and a car, made up from the
+  week).
+  - As many tries as you like all week: your best counts.
+  - In an online league (Options > Online), everyone's best this week
+    goes up on the board, shown on the MODES tab along with how long
+    until the next one.
+- New challenges (MODES > Challenges):
+  - The clean race: four laps of Harbour Point from mid-grid with the
+    rules on. Get to the flag without touching another car, without a
+    track-limits strike and without a penalty.
+  - The comeback: five laps of Spa from dead last on a grid of twelve.
+  - The rain master: four laps of Silverstone in the rain, from sixth.
+- Last-lap scenarios (MODES):
+  - P5, one to go: Brands Hatch, fifth, on fresh tyres against four on
+    worn-out ones. Win it.
+  - Hold on: Monza, leading on worn-out tyres with five on fresh ones
+    behind, in the slipstream.
+  - Here comes the rain: Bathurst, third, the rain just arrived and
+    everyone on slicks.
+- Fix: challenges (and the driving school, and the daily race) no longer
+  start with a practice session if you have practice switched on, and
+  always race one class (with GT4s on, you'd have started behind the
+  GT3s, whatever the grid slot).
+
+v91 — 2026-09-28 — versions\v91_2026-09-28_dirt-helmets-wet-sheen-confetti-big-screens.html
+-------------------------------------------------------------------------------------------
+- Dirt on the cars: trips over the grass and gravel, and following in the
+  spray, leave a car grubby (brown from the back and down the sides), a
+  little more every lap.
+  - Options > Graphics > Dirt on the cars on/off.
+- Drivers' helmets: just visible through the windscreens, in their
+  colours.
+  - Options > Graphics > Helmets on/off.
+- Wet line sheen: when the track is soaked, the racing line glistens down
+  the middle (with local showers too).
+  - Options > Graphics > Wet line sheen on/off.
+- Final-lap confetti: the main grandstand throws ticker tape as the leader
+  starts the last lap. It flutters out over the track, settles and fades.
+  - Options > Graphics > Final-lap confetti on/off.
+- Big screens behind the grandstands showing the race, in turn: the top
+  three and the lap, a close-up of the leader, and the latest news.
+  - Options > Graphics > Big screens on/off.
+
+v90 — 2026-09-28 — versions\v90_2026-09-28_pit-crews-pit-board-headlights-victory-lap-tyre-look.html
+----------------------------------------------------------------------------------------------------
+- Pit crews: as a car comes down the pit lane, its crew waits at the front
+  of the garage. When it stops they run out, in the team's colours:
+  - four on the wheel guns (sparks as they work),
+  - a jack at each end,
+  - the lollipop man in front of the nose: red for brakes on, green for
+    go.
+  - Options > Graphics > Pit crews on/off.
+- Your pit board: each lap as you pass the pit wall, the board shows your
+  position, the gaps to the cars ahead and behind (with their names), and
+  the laps (or, in endurance, the time) left.
+  - Options > HUD > Pit board show/hide.
+- Automatic headlights: each driver switches their lights on at their own
+  moment as the light fades (dusk, an endurance race's sunset into night,
+  the rain), with a flick as they come on, and off again as it lightens.
+  - The safety car, pace car and service vehicles always have theirs on.
+  - Options > Graphics > Headlights: in the dark (as before), or
+    automatic.
+- Victory lap: the winner waves a chequered flag from the cockpit on the
+  way round after the finish, and the grandstands stand as they pass.
+  - Options > Graphics > Victory lap on/off.
+- Tyre wear on the cars: the tyres go from glossy black to a worn grey,
+  with the compound's colour on the sidewall.
+  - Options > Graphics > Tyre wear on the cars on/off.
+- Fix: the pit entry line penalty (v89) could catch a normal entry that
+  was just a little late. Now it only applies if you join the pit lane
+  where it's already well clear of the track (you came across the line
+  and the grass).
+
+v89 — 2026-09-28 — versions\v89_2026-09-28_white-flag-photo-finish-thousandths-fl-point-pit-lines.html
+------------------------------------------------------------------------------------------------------
+- The white flag.
+  - F1 style: the marshals wave white before a slow vehicle (the medical
+    car or a recovery truck out on the circuit, a car limping on a broken
+    wheel, a failing engine, a slow puncture). You get a warning as you
+    come up to it.
+  - US style: it means the final lap.
+  - Rules > Flags & safety > Flags > White flag: off, slow vehicle ahead,
+    or final lap.
+- Photo finish: when two cars cross the line within a tenth of a second,
+  the finish-line camera's photo pops up.
+  - It's black and white, with the leading car on the line, the other
+    where it was at that moment, and the gap to the thousandth.
+  - The commentator calls it too.
+  - Rules > Flags & safety > Finish > Photo finish on/off.
+- Timing to the thousandth: finishing times are now worked out between
+  frames, so the results and gaps show thousandths, and a close pair is
+  classified in the order they really crossed.
+  - A dead heat (level to the thousandth): they share the place, and the
+    points for the two places are split.
+  - Rules > Flags & safety > Finish > Dead heats on/off.
+- Fastest-lap point: in a championship, a bonus point for the fastest lap
+  of the race, marked ⏱ by their points.
+  - Rules > Flags & safety > Finish > Fastest lap point: off, top 10
+    finishers, or any finisher. Off by default.
+- Pit entry and exit line penalties:
+  - For you: turning into the pit lane across the solid line (a late
+    dive).
+  - Now and then an AI driver cuts across the pit exit line.
+  - Rules > Penalties > Pit lane > Pit entry and exit lines: no penalty,
+    5 s, 10 s or a drive-through.
+- Tidy: a code comment put back in its place.
+
+v88 — 2026-09-28 — versions\v88_2026-09-28_corner-damage-limping-oil-flags.html
+-------------------------------------------------------------------------------
+- Damage by corner: each hit lands on the corner it came from.
+  - A damaged front turns in less, and a damaged rear has less traction.
+  - A car hurt on one side pulls towards it, so you steer against it.
+  - The speedometer shows a little car with each corner coloured.
+  - Rules > Damage > Damage by corner on/off.
+- Broken wheels: a big enough hit to one corner breaks the wheel.
+  - The car limps back to the pits on three, in a shower of sparks from
+    the bare hub, tilted down on that corner and off the racing line.
+  - Your engineer talks you in.
+  - Rules > Damage > Broken wheels on/off.
+- Oil on the track: an engine that lets go leaves a trail of oil as it
+  coasts to a stop.
+  - It's slippery (the AI can spin on it) until the marshals put cement
+    dust down, then it's gone a minute or so later.
+  - The marshals nearby wave the oil flag (yellow and red stripes).
+  - Rules > Flags & safety > Flags > Oil on the track on/off.
+- The black-and-orange ("meatball") flag, with the car's number: for a car
+  too damaged to be safe (a broken wheel, or 60% damage). It must pit for
+  repairs; if it's you and you ignore it for two laps, it's a
+  drive-through.
+  - Rules > Flags & safety > Flags > Black-and-orange flag on/off.
+- The black-and-white flag (a warning for unsporting driving) now also
+  comes out for weaving to defend and for causing contact. A second one
+  is a 5-second penalty.
+  - Rules > Flags & safety > Flags > Black-and-white flag: track limits
+    only, or also weaving and contact.
+  - (The list had both a "black-and-orange flag" and a "meatball flag",
+    which are the same flag, so the second slot went to these
+    black-and-white warnings.)
+- Also: your own engine can now leave oil too, if it blows.
+
+v87 — 2026-09-28 — versions\v87_2026-09-28_pressures-crews-botches-queues-stacking.html
+---------------------------------------------------------------------------------------
+- Tyre pressures: a new setup item (19 to 23 psi, set cold).
+  - Pressures rise as the tyres heat up, and grip best at about 27 psi
+    hot.
+  - Too high (a hot day, a hot track): less grip and more wear. Too low
+    (cold, or the wet): less grip.
+  - ▲ or ▼ by the tyre temperature on the speedometer when they're out,
+    and your engineer tells you if they're well out.
+  - The AI's engineers set theirs for the conditions at the start; a
+    change in the weather catches everyone out.
+  - The Wet setup preset raises them.
+  - Rules > Tyres & pits > Temperature > Tyre pressures on/off.
+- Pit crew ratings: every team's crew has a rating from ★ to ★★★★★.
+  - It sets how quick their stops are (about 1.2 seconds either way) and
+    how rarely they fumble one.
+  - It's shown when a car pits, and on your pit stop panel.
+  - Rules > Tyres & pits > Pit stops: crew ratings on/off, and your own
+    crew's rating (in a career with a contract, your team's).
+- Botched stops: now and then a stop goes wrong.
+  - A stuck wheel nut, the wrong tyres brought out, or a loose wheel that
+    comes off a few seconds after rejoining (limp back to the pits, and a
+    penalty if unsafe releases are penalised).
+  - More likely with a worse crew, and in the rush of a safety car.
+  - Rules > Tyres & pits > Pit stops > Botched stops: off, rare or
+    normal.
+- Pit lane traffic: cars queue behind the car ahead in the pit lane
+  instead of driving through it.
+  - A crowded lane under a safety car jams up, and the ticker notes it.
+  - Rules > Tyres & pits > Pit stops > Pit lane traffic: drive through,
+    or queues.
+- Double-stacking: teammates share a pit box, and when both come in
+  together the second waits behind the first.
+  - Your engineer tells you if it's you.
+  - Rules > Tyres & pits > Pit stops > Double-stacking: both at once, or
+    wait their turn.
+
+v86 — 2026-09-28 — versions\v86_2026-09-28_pit-game-tyre-change-engine-modes-fuel.html
+--------------------------------------------------------------------------------------
+- Pit stop mini-game: at your stop, a marker sweeps across a bar for each
+  wheel in turn.
+  - Press (Space, X on a gamepad, or tap the panel) while it's in the
+    green and the crew are quicker on that wheel. Too early or too late
+    and a wheel nut sticks.
+  - Then the lollipop: go on the green light.
+  - Leave it alone and the crew work at their normal pace.
+  - The time you gained or lost shows as you leave.
+  - Rules > Tyres & pits > Pit stops > Pit stop mini-game on/off.
+- A choice of tyre change: before a stop (Y, or LB on a gamepad), pick one
+  of:
+  - All four tyres.
+  - The fronts only: a quicker stop, the same compound, half the wear
+    gone.
+  - No tyres: for fuel, repairs or a penalty.
+  - The AI change just the fronts for a short last stint.
+  - Rules > Tyres & pits > Pit stops > Tyre change choice on/off.
+- Engine modes (E, or RB on a gamepad):
+  - Save: a little less power, 20% less fuel.
+  - Race.
+  - Push (qualifying mode): more power and top speed, 15% more fuel, and
+    it wears the engine.
+  - Your engine has to last the weekend (qualifying and the race). A
+    tired one loses power, and a worn-out one can let go.
+  - The speedometer shows the mode and a bar for the engine's life.
+  - The AI push to attack and defend, and save fuel when they need to.
+  - Rules > Cars > Engine: engine modes on/off; engine wear off, normal
+    or high.
+- Fuel saving (endurance): fuel now burns with the throttle as well as the
+  distance, so lifting and coasting into the braking zones saves some.
+  - A LIFT cue on the speedometer a moment before each braking zone, when
+    you're saving fuel (Options > Assists > Lift-and-coast cue: off, when
+    saving fuel, or always).
+- The engineer's fuel target: when the flag is within reach on this tank
+  with some saving, your engineer gives you a target each lap ("save 0.8
+  this lap").
+  - The speedometer shows how this lap is going against it (FUEL +0.3 /
+    −0.2).
+  - Rules > Race weekend > Endurance: fuel use (distance, or distance and
+    throttle) and the engineer's fuel target on/off.
+- Fixes:
+  - Mistakes under pressure (v84) came too often in a pack. Now the car
+    behind has to be a quicker driver, it builds over about 5 seconds,
+    not in the first 30 seconds, and it has a smaller effect. "The
+    pressure told" is only said after a real mistake (a lock-up, spin or
+    crash), and not so often.
+  - In endurance races with classes, the lap and clock label ran into
+    your position ("P5 GT4"). It now shrinks to fit.
+  - Your own engine can now fail (a worn-out engine); you retire and the
+    TV cameras take over.
+
+v85 — 2026-09-28 — versions\v85_2026-09-28_pit-reactions-memory-tyres-sc-fatigue.html
+-------------------------------------------------------------------------------------
+- Pit wall reactions: when a car pits, the teams of the cars just ahead
+  and behind it (within 3 seconds) may bring theirs in on the next lap to
+  cover the undercut.
+  - Only if their tyres allow it: still no AI stop on 40% or more.
+  - Veterans react most; hotheads and tyre whisperers tend to stay out.
+  - "The pit wall reacts: Tia will pit to cover you." Your engineer tells
+    you when someone near you pits.
+  - Rules > AI drivers > Strategy > Pit wall reactions: off, sometimes or
+    nearly always.
+- The AI remember your hits: run into a driver and next time they start
+  with a grudge against you, and race you harder (attacking, blocking,
+  squeezing).
+  - A big enough grudge never quite cools during the race. It fades over
+    the next few races, and some of it goes when they get past you.
+  - "Tia remembers your last run-in at Maple Ridge."
+  - Records > Drivers shows who remembers.
+  - Rules > AI drivers > Memory: off, for a few races, or for a long time.
+- Visible tyre management: on their last stint, AI drivers whose tyres
+  won't last to the flag slow down a touch to save them.
+  - 🍃 by their tyres on the timing tower, and a note in the ticker.
+  - Rules > AI drivers > Strategy > Tyre management on/off.
+- Stops under the safety car: with the field slowed, the AI drivers due a
+  stop come in (their tyres allowing); tyre whisperers tend to stay out.
+  - Your engineer offers you the cheap stop too.
+  - Rules > Flags & safety > Safety car > AI stops under the safety car:
+    off, some or most.
+- AI fatigue in endurance races: a long stint wears a driver out, making
+  them a little slower and more mistake-prone.
+  - 😓 on the timing tower.
+  - A driver change brings in a fresh driver; a pit stop gives a short
+    breather.
+  - Rules > Race weekend > Endurance > AI fatigue: off, on or strong.
+
+v84 — 2026-09-28 — versions\v84_2026-09-28_form-radio-trains-pressure-backmarkers.html
+--------------------------------------------------------------------------------------
+- Driver form: in a championship, drivers go on hot and cold streaks.
+  - Finishing high up, winning, podiums and beating their pace lift a
+    driver's form. Crashes and finishes down the order drain it, and it
+    fades back a little each round.
+  - Hot drivers are a touch quicker and make fewer mistakes; cold ones the
+    opposite.
+  - 🔥 and 🧊 badges on the timing tower and the championship table, and
+    news of the hottest and coldest drivers before the start.
+  - Rules > AI drivers > Form:
+    - Driver form: off, mild (±0.4% pace) or strong (±1%).
+    - Show form on/off.
+- Overheard team radio: the other drivers' radio messages in the ticker,
+  as on the TV feed.
+  - For example: "That was dangerous!", "My tyres are gone!", "Blue flags!
+    He's not moving!", "I can't shake Tia off", "Yes! Get in there!"
+  - They come after hits, spins, being passed, worn tyres, grudges, engine
+    failures and wins.
+  - Options > Commentary > AI radio:
+    - Off, in the ticker, or ticker and voice (a radio voice with the
+      click).
+    - How often: every 20, 10 or 5 seconds at most.
+- Slipstream trains: the longer the line in front, the stronger the tow
+  (the third car gets 22% more, the fourth 44%).
+  - The AI hold station in a train on the straights, then pull out for
+    the braking zone.
+  - The HUD shows "TRAIN ×4", and the commentator calls long trains.
+  - Rules > Cars > Slipstream:
+    - Slipstream: off, normal or trains.
+    - Tow strength: weak, normal or strong.
+- Mistakes under pressure: a car sitting right behind for a few seconds
+  makes a driver more likely to lock up, run wide or spin.
+  - The Wall and Veterans feel it less, Rookies and Hotheads more.
+  - "The pressure told on Cody, with you right behind."
+  - Rules > AI drivers > Racecraft > Mistakes under pressure: off, normal
+    or high.
+- Backmarkers who fight: some lapped drivers (Hotheads, The Wall and
+  Rookies most) ignore the blue flags for a few seconds and defend
+  against the leaders.
+  - The leader complains on the radio; your engineer tells you to be
+    patient if it's you.
+  - Rules > AI drivers > Racecraft > Backmarkers: always move over, some
+    fight, or many fight.
+
+v83 — 2026-09-28 — versions\v83_2026-09-28_pa-echoes-rain-cars-chants.html
+--------------------------------------------------------------------------
+- The circuit's PA announcer: a voice over the loudspeakers for the crowd,
+  after a "bing-bong" chime.
+  - It's a different voice from the commentators, and louder the nearer
+    the camera is to a grandstand.
+  - It covers:
+    - The welcome, when there's time before the lights (the TV intro or a
+      rolling start), and the grid.
+    - The pit lane opening, and pole position.
+    - The safety car and red flags.
+    - The winner, and the podium ceremony ("In third place...").
+  - With chatter, it adds notices in between: lost property, the car park,
+    birthdays for the friends' families, the burger van...
+  - Options > Commentary > PA announcer:
+    - Off, announcements, or with chatter.
+    - Chime on/off.
+    - Loudness: by the grandstands, or everywhere.
+    - A button to hear it.
+- Echoes: your engine (and its bangs, and the tyres) echo in the Marina
+  Nights tunnel, under bridges, and off the pit garages.
+  - Options > Sound > Engines > Echoes: off, on or strong.
+  - The crowd goes quiet inside the tunnel.
+- Rain sounds: the hiss of the rain all around, and the patter of drops on
+  your car's roof.
+  - There's none in a tunnel, and less under a bridge.
+  - With local showers, you hear it where the rain is.
+  - Options > Sound > Rain: off, rain, or rain on the roof.
+- Other cars:
+  - The car nearest the one you're watching has its own engine note, in
+    its model's voice. It's louder the closer it is, and drops in pitch
+    as it goes past ("neeeowww").
+  - The cars around the camera are heard changing up.
+  - Options > Sound > Engines > Other cars: off, gear changes, or engines
+    and gear changes.
+- Crowd chants: now and then the grandstand near the camera chants for
+  its favourite.
+  - Each track has its own favourite (one of the friends) and its own
+    style: a name chant ("Ti-a! Ti-a!"), clapping, air horns or drums.
+  - Lead the race and they often chant your name.
+  - The stand gets on its feet, and the ticker says what they're doing.
+  - Options > Sound > Crowd > Chants on/off, plus a button to hear one.
+
+v82 — 2026-09-27 — versions\v82_2026-09-27_surface-sounds-victory-sting.html
+----------------------------------------------------------------------------
+- The tyres sound different on each surface, for the car you're driving
+  or watching:
+  - The squeal is on the tarmac only: softer over a kerb, and lower and
+    softer in the wet.
+  - Kerbs: the rumble strips' "brrrr", quicker the faster you go.
+  - Gravel crunches (a patter of stones); sand is softer.
+  - Grass swishes; dirt run-off crunches a little.
+  - In the wet, the tyres hiss through the standing water: louder the
+    wetter and the faster.
+  - Options > Sound > Tyres:
+    - Tyre squeal: off, quiet, normal or loud.
+    - Surface sounds on/off.
+    - Wet tyres hiss on/off.
+- Victory sting: a few triumphant bars when you take the chequered flag
+  first.
+  - It's in the key of the track's music, and the music ducks under it.
+  - Options > Sound > Music:
+    - Victory sting: off, wins, or wins and podiums (a shorter "ta-da"
+      for second or third).
+    - Style: brass, synth or 8-bit arpeggios.
+    - A button to hear it.
+
+v81 — 2026-09-27 — versions\v81_2026-09-27_dynamic-music-crowd.html
+-------------------------------------------------------------------
+- Dynamic music: the music follows the race (Options > Sound > Music).
+  - A heartbeat under the pad as the start lights come on, quickening
+    with the last lights.
+  - In a close fight with the car ahead or behind (the one you're
+    watching), tension builds: a pulse on the chord's root, the hi-hats
+    filling in, risers and snare rolls into each phrase. The closer the
+    gap, the tenser, and more so for the podium.
+  - The final lap: the whole band, a touch quicker. It can also go up
+    two notes, like the last chorus of a pop song.
+  - Behind a safety car, full-course yellow or red flag it drops to a
+    muffled pad and bass.
+  - Options:
+    - Dynamic music on/off.
+    - Close fight: ignored, or within 0.6 s, 1 s or 1.6 s.
+    - Final lap: as normal, builds, or builds with a key change.
+    - Under caution: plays on, or muffled.
+    - Start lights: just the pad, or heartbeat.
+- The crowd: a hum of voices all race that follows the race
+  (Options > Sound > Crowd).
+  - It's louder as the camera passes a grandstand, rises as the lights
+    come on, and roars at the start and for the winner.
+  - It gets louder for close fights and the final lap, and is hushed
+    behind a safety car.
+  - An "ooh!" from the stands at a big crash.
+  - Options:
+    - Crowd hum: off, by the grandstands, or everywhere.
+    - Follows the race: on, or a steady hum.
+    - Gasps on/off.
+  - New Crowd volume slider (the cheers moved there from Effects).
+- Tweak: the Porsche-style flat-six is a little louder (it was the
+  quietest at high revs).
+
+v80 — 2026-09-27 — versions\v80_2026-09-27_colour-blind-engine-sounds.html
+--------------------------------------------------------------------------
+- Colour-blind modes (Options > Graphics > Colours). Every colour that
+  means something swaps to one that stays distinct: up or down, faster or
+  slower (the live delta, gaps, positions gained), the sector boxes, tyre
+  wear and temperature, brake temperature, the racing line, and the GT3/GT4
+  class colours.
+  - Red-green (protanopia or deuteranopia, the most common): blue for good
+    and orange for bad. Sectors are violet (fastest of anyone), yellow (your
+    best) and grey (slower). The racing line is blue, yellow and orange.
+  - Blue-yellow (tritanopia): teal for good and red for bad. Sectors are
+    crimson, teal and grey. The racing line is teal, white and red.
+  - Based on Okabe and Ito's colour-blind-safe palette.
+- Each car model has its own engine, after the GT3 car it's styled on:
+  - Ferrari-style: a twin-turbo V6 that revs to 8,000.
+  - Porsche-style: a flat-six that screams to 9,400, with no turbos.
+  - Bentley-style: the twin-turbo V8 (the original sound).
+  - Mercedes-style: a big 6.2 litre V8 with no turbos: deeper, more
+    burble, more crackle.
+  - BMW-style: a turbo straight-six: smooth, with the most turbo whistle.
+  - You hear whichever car you're driving or watching. The Garage shows
+    your car's engine: click the car to rev it.
+- New Options > Sound > Engines section:
+  - Engine sounds: each car its own, or all the same (the V8).
+  - Turbo whistle and blow-off: on or off.
+  - Pops and bangs: off, some or lots.
+  - Gearbox whine: on or off.
+
+v79 — 2026-09-27 — versions\v79_2026-09-27_tc-abs-assists.html
+--------------------------------------------------------------
+- Traction control and ABS (Options > Assists).
+  - Too much throttle at low speed now spins the rear wheels, more so in
+    the wet, on cold tyres or while turning.
+    - Traction control High cuts the power and the car stays straight
+      (as before).
+    - Low lets it slide a little.
+    - Off: the rear steps out and you have to catch it.
+  - Braking hard at speed can lock the front wheels, more so while turning
+    or in the wet.
+    - ABS (on by default) stops that.
+    - Without it, the car won't turn while they're locked, and the tyres
+      flat-spot. Brake in a straight line, then turn.
+  - TC and ABS lights by the speedometer flash when they step in (Aid
+    lights: hide them if you like).
+- Auto-brake (Options > Assists): brakes for the corners when you're
+  coming in too fast for the racing line.
+  - When needed: only when you'd clearly miss the corner.
+  - Always: it does all the braking for you.
+  - An AUTO-BRAKE light shows when it's working.
+- Steering assist (Options > Assists): steers you towards the racing
+  line, going by where the car is actually heading, since it slides.
+  - Gentle: mostly as you near the edge of the track.
+  - Strong: all the time. You still steer.
+  - With auto-accelerate, auto-brake and a strong steering assist, the
+    car will lap almost by itself: handy for learning a new track, or on
+    a phone.
+
+v78 — 2026-09-27 — versions\v78_2026-09-27_forecast-brake-fade.html
+-------------------------------------------------------------------
+- Weekend forecast: with the weather on Random, the weekend's weather is
+  settled as soon as you pick the race.
+  - The Race tab shows the forecast: the sky, and the chance of rain in
+    the race, with roughly when (early on / mid-race / late on).
+  - Your engineer reminds you at the start.
+  - What's forecast is what you get, as far as the forecasters can be
+    trusted.
+  - Rules > Weather > Forecast: show it or not, and how reliable the
+    forecasters are (spot on, good, unreliable).
+- Brake fade: the brakes heat up with every hard stop and cool on the
+  straights.
+  - Past about 650°C they fade (up to 45% less braking) until they cool.
+    Long, heavy braking zones and downhill ones are the worst: Bathurst
+    and Monza now and then.
+  - The speedometer shows the brakes' temperature (orange as they near
+    fading, red when they do).
+  - The discs glow orange-red on the cars when they're hot, and your
+    engineer warns you when yours fade.
+  - The AI brake earlier on hot brakes.
+  - New setup item: brake ducts. Bigger ducts cool the brakes faster, for
+    a touch of top speed. The setup presets set them too.
+  - Rules > Cars > Brakes > Brake fade: off, on or heavy. Arcade turns it
+    off.
+
+v77 — 2026-09-27 — versions\v77_2026-09-27_classes-practice.html
+----------------------------------------------------------------
+- Class racing: GT3 and GT4 on the track together.
+  - GT4 cars have less power and less grip, and start behind the GT3s.
+  - Each class has its own positions: the timing tower marks each car's
+    class (red GT3, green GT4), and your position shows as "P2 GT4".
+  - A GT4 gets the blue flag when a GT3 catches it.
+  - The results give your class result ("YOU WIN IN GT4!") and your
+    overall place.
+  - In a championship, points go by the place in your class, and each
+    class has its own champion.
+  - Rules > Race weekend > Classes: one class or two, how much of the
+    field races in GT4 (a third, half or two thirds), and your own class.
+- Practice sessions: a timed session before qualifying (or the race).
+  - Choose 3, 5 or 10 minutes on the Race tab (the Practice row).
+  - Try the track, your setup (Pause > Setup) and the tyres. The time
+    left shows top left.
+  - At the end there's a timesheet (your engineer tells you where you
+    stand), then on to qualifying.
+
+v76 — 2026-09-27 — versions\v76_2026-09-27_reverse-grid-driver-swaps.html
+-------------------------------------------------------------------------
+- New format: Two races (reverse grid).
+  - Race 1 starts from the qualifying grid.
+  - Race 2's grid is race 1's result, with the top finishers in reverse
+    order: from P1 to the back of the reversed group, so the winner has
+    to fight through.
+  - "Race 2 (Enter)" on the results starts it.
+  - Both races score full points in a championship.
+  - Rules > Race weekend > Two races: how many are reversed (top 6, 8,
+    10 or everyone), and race 2's length (the same, two thirds, half).
+- Driver swaps in endurance races: every car has two drivers, who swap at
+  the pit stops.
+  - A swap adds a few seconds to the stop (2, 3 or 5).
+  - The timing tower shows who's driving (⇄ for the co-driver), and you
+    get a message when your co-driver takes over.
+  - You drive both stints, under both names. Set your co-driver's name in
+    the Garage, or have one picked for you.
+  - Optional minimum drive time: each driver must drive a quarter or a
+    third of the race, or it's a 60-second penalty at the finish.
+  - Rules > Race weekend > Endurance: swaps off / at every stop / every
+    other stop, the swap time, and the minimum drive time.
+- Fixed: watching an endurance race (Spectate) left the Race tab's
+  description blank.
+
+v75 — 2026-09-27 — versions\v75_2026-09-27_news-push-to-pass.html
+-----------------------------------------------------------------
+- News headlines from your racing:
+  - race wins ("Brandon charges from P9 to win at Spa"), podiums, and who
+    won when you didn't
+  - carnage, and mastering the rain
+  - champions and the teams' title
+  - fiery interview answers
+  - sponsors, contracts and promotions in your career
+  They scroll across the top of the menu, and Records > News has the
+  front page, The Mini Racer Times. Options > Profile > News ticker hides
+  the menu one.
+- Push to pass (Rules > Cars): extra power for as long as it's on.
+  - Press B (X on a gamepad), and press again to save the rest.
+  - It comes from an allowance of seconds for the race.
+  - The meter sits above the speedometer, and a blue light glows on any
+    car using it.
+  - The AI use theirs to attack a car just ahead on a straight, and to
+    defend from one using its own, spread over the race.
+  - Not under yellows or the safety car, and not on the first lap unless
+    you allow it.
+  - Settings: off, mild (+5%), normal (+8%) or strong (+12%); allowance
+    20, 40, 60 or 100 seconds; first lap allowed or not; AI use on or
+    off.
+  - Off by default. The Arcade preset turns it on.
+  - The key can be changed in Options > Controls.
+
+v74 — 2026-09-27 — versions\v74_2026-09-27_driver-bios-interviews.html
+----------------------------------------------------------------------
+- Driver portraits and bios (Records > Drivers). Every driver has a
+  helmet portrait in their own colours, with their number on it, and a
+  bio: where they're from, their age, their racing style, a favourite
+  track, and something they'd say. Your friends' bios stick to the
+  racing. The page shows everyone you've raced (and your friends), with
+  your record against each: races together, how often you finished
+  ahead, and their wins.
+- Post-race interviews: after a race, 🎤 on the results brings a reporter
+  with a question about how your race went (a win, a podium, coming
+  through the field, losing places, a penalty, not finishing...).
+  - The winner has their word first.
+  - Answer humbly, confidently, or with some fire about another driver.
+    The fans like all of it (fiery most), and every interview earns a
+    little XP.
+  - In a championship, a fiery answer gets remembered: that driver comes
+    after you next round.
+  - Your fans are counted in the Hall of fame.
+  - Options > Commentary > Post-race interviews turns them off.
+
+v73 — 2026-09-27 — versions\v73_2026-09-27_save-slots-turntable.html
+--------------------------------------------------------------------
+- Save slots (Records > Save slots): save the whole game into one of three
+  slots and load it back later.
+  - A save holds everything: settings, career, stats and achievements,
+    lap records and ghosts, your tracks, friends' ghosts, and any
+    championship in progress.
+  - Each slot shows its name, date, level, races, wins and career.
+  - Loading replaces the game as it is now (it asks first) and reloads
+    the page.
+  - ⤓ saves a slot, or the game as it is now, as a file (.mrsave). "Load
+    a save file" opens one: back up your game, or move it to another
+    computer.
+  - Saved replays stay where they are (they're big).
+- Garage turntable: your car now turns slowly on a lit platform.
+  - Drag it to spin it yourself; it keeps turning when you let go.
+  - Click the car to rev the engine (the brake lights glow).
+  - Options > Graphics > Garage turntable: still, slow or fast.
+
+v72 — 2026-09-27 — versions\v72_2026-09-27_contracts-hall-of-fame.html
+----------------------------------------------------------------------
+- Contracts (the career): at the end of a season, teams in the series
+  you'll race in next can offer you a drive. The better you finished, the
+  more offers, and the better the teams.
+  - An offer is:
+    - their car (see its engine, brakes, aero and tyres first)
+    - a salary every race, plus a share of the prize money
+    - one or two seasons
+    - a target for the championship: win it, or finish in the top 3, 5
+      or 10
+  - You race in their colours on the timing tower, with a teammate.
+  - Meet the target and they want you back for more money. Miss it and
+    they let you go.
+  - Or stay independent in your own car. It waits in the garage while you
+    drive for a team, and you can keep upgrading it.
+  - Rules > Career > Contracts turns them on or off.
+- Hall of fame (Records):
+  - A trophy cabinet for every championship, career title and teams'
+    title you win. Click a trophy for when and where.
+  - The dates of your firsts: first race, win, podium, pole and title.
+  - Your best: wins, titles, longest winning streak, level and
+    achievements.
+  - Every career you've had, including the ones you retired from.
+- The career's promotion text now follows the promotion rule you chose.
+
+v71 — 2026-09-27 — versions\v71_2026-09-27_sponsors-xp-levels.html
+------------------------------------------------------------------
+- XP and levels: everything you do earns XP.
+  - What earns it: laps, overtakes, finishing (more the higher up), wins
+    and podiums, pole, fastest lap, clean races, lap records, medals,
+    achievements, championships and career titles.
+  - Each level brings a title: Rookie, Club racer, Racer, Pro, Ace,
+    Champion, Legend.
+  - The results show what you earned in that race (+245 XP), and Records >
+    Career stats shows your level and progress.
+- Five new livery patterns, unlocked by levelling up:
+  - Flames at level 3
+  - Lightning at level 6
+  - Carbon fibre at level 10
+  - Gold leaf at level 15
+  - Camo at level 20
+  Locked ones show their level in the livery editor. Options > Profile >
+  Level rewards unlocks them all now, if you'd rather. XP and levels can
+  be hidden there too.
+- Sponsors (the career): each season, pick one of three offers.
+  - Your sponsor's name goes on the side of your car, and they pay a
+    signing fee.
+  - They also pay a bonus every race you meet their goal: finish in the
+    top 10 / top 5 / on the podium, win, keep it clean, finish higher
+    than you started, set the fastest lap, beat your teammate or beat
+    your rival.
+  - Meet the goal in three races out of four and there's a season bonus
+    too.
+  - Harder goals pay more. You can also race without a sponsor.
+- Rules > Career:
+  - Sponsors on or off.
+  - Prize money: low (a slow grind), normal or high (a quick climb).
+  - Promotion: the champion only, the top 3, or the top 5.
+
+v70 — 2026-09-27 — versions\v70_2026-09-27_saved-replays-teams-championship.html
+--------------------------------------------------------------------------------
+- Saved replays: keep a race's replay and watch it again later.
+  - After a race, watch the replay (V) and press 💾 Keep (or K). Up to 8
+    replays are kept in this browser.
+  - ⤓ Download saves the replay as a file (.mrr) to keep, or to send to a
+    friend.
+  - Records > Replays lists the ones you've kept: watch, download or
+    delete them. "Open a replay file" plays a downloaded one, yours or a
+    friend's.
+  - The track comes with the replay, even a friend's own track from the
+    editor, so the replay plays anywhere.
+  - Replays are small (a 2-lap race with 10 cars is about 60 KB).
+  - The director, highlights, slow motion and clip saving all work as
+    before, and the wet track comes back as it was.
+- Teams' championship: in a championship with teams, there's now a
+  teams' table too, adding up both drivers' points.
+  - On the results, click TEAMS to see it (DRIVERS goes back).
+  - There's a teams' champion at the end, and a new achievement: Team
+    player (win the teams' championship).
+  - Rules > Teams & rivals > Teams' championship turns it on or off.
+
+v69 — 2026-09-27 — versions\v69_2026-09-27_track-temperature-kerbs.html
+-----------------------------------------------------------------------
+- Track temperature changes through the race.
+  - The sun heats the track, and a passing cloud or the rain cools it.
+    So does the sun going down in a sunset race, or night falling in an
+    endurance race. At dawn it warms up.
+  - On a hot track the tyres run hotter and wear faster. A cold track has
+    less grip.
+  - It shows in the corner of the minimap (🌡 41°).
+  - Your engineer warns you when the track gets very hot or cold.
+  - Rules > Weather > Track temperature: on or off, and how cloudy
+    (clear skies, some clouds, changeable).
+- Kerb types. As well as the flat red-and-white kerbs there are:
+  - Rumble strips (ridged): they shake the car and cost a little grip.
+  - Sausage kerbs: yellow humps behind the apex of the slow chicanes (the
+    Bus Stop at Spa, Monza's first chicane...). Cut across one and it
+    throws the car sideways; it can spin an AI driver, or dent your car.
+  - Rules > Tracks > Kerbs: all flat, rumble strips and sausage kerbs, or
+    rumble strips only, and sausage kerb damage on or off.
+
+v68 — 2026-09-27 — versions\v68_2026-09-27_rubber-marbles.html
+--------------------------------------------------------------
+- Rubbering in: rubber goes down on the racing line as the cars lap, so a
+  green track grips better and better through qualifying and the race.
+  - Off the line you don't get much of it, and rain washes it away.
+  - You can see it: the racing line darkens as it rubbers in.
+  - Your engineer tells you at the start if the track is green or
+    rubbered in.
+- Marbles: bits of rubber worn off the tyres collect off the racing line
+  in the corners, and show as little black pellets.
+  - Drive through them and there's less grip.
+  - Your tyres pick some up and stay slippery for a few seconds, and the
+    speedometer says MARBLES.
+  - Going round the outside, or defending off-line, now costs something.
+    The AI feels it too.
+  - Rain washes the marbles away.
+- Rules > Tracks > Track evolution:
+  - Rubbering in: off, normal or fast.
+  - The track at the start: green, some rubber, or rubbered in.
+  - Marbles: off, normal or lots.
+  - Arcade turns rubbering in and marbles off.
+
+v67 — 2026-09-27 — versions\v67_2026-09-27_hills-rain-showers.html
+------------------------------------------------------------------
+- Hills that you can feel. Uphill the cars slow down and stop sooner;
+  downhill they run faster and need longer to brake. Over a crest at speed
+  the car goes light (less grip, and it slides), and in a dip it's pressed
+  down (more grip).
+  - The real circuits have their real heights, taken from elevation data
+    (Open-Meteo, Copernicus DEM): Bathurst climbs 171 m up the mountain,
+    Spa drops 96 m, the Nürburgring 52 m, Brands Hatch 40 m, and
+    Silverstone is nearly flat.
+  - Monte Carlo climbs to Casino Square, Suzuka has its slopes, and the
+    other tracks follow the lie of their land (the same hills the ground
+    shading shows).
+  - The AI knows about hills too: it plans longer braking downhill.
+  - Rules > Tracks > Hills: Flat, Normal or Strong, and crests and dips
+    on or off. Arcade makes it flat.
+  - The speedometer shows the gradient (▲ 8% / ▼ 12%) and CREST as you
+    go over the top of one. You can hide it (Options > HUD).
+  - The TRACKS tab shows each track's height profile round the lap.
+- Rain showers: with the weather on Random, rain now comes as a shower
+  drifting across the circuit on the wind. You can watch it come in on
+  the minimap's radar.
+  - Part of the lap can be soaking while the rest is dry. Each stretch
+    dries out behind the shower, and the dry line comes back first.
+  - Every car feels the wet where it is, and the rain on screen is how
+    hard it's falling where you are.
+  - The commentators and your engineer say where it's raining: "A shower!
+    Rain is falling at Copse".
+  - Rules > Weather: showers or rain over the whole track at once, and
+    the size of the showers (small, medium, large).
+- The speedometer's Damp / Wet label now shows the track where you are.
+
+v66 — 2026-09-27 — versions\v66_2026-09-27_track-editor-corner-names.html
+-------------------------------------------------------------------------
+- Track editor: draw your own circuit. It's on the new TRACKS tab: "Make a
+  new track", or "Edit a copy" of any track.
+  - Click to add a point; the track is a smooth curve through the points.
+  - Drag a point, or grab the track itself, to reshape it.
+  - Right-click a point to delete it. Drag empty ground to move around,
+    and use the wheel to zoom.
+  - It checks your track as you go:
+    - Stretches too close together show in red.
+    - Corners too tight show in orange.
+    - The pit lane mustn't run into another stretch.
+    - The track must be at least 1 km, no more than 12 km, and fit a big
+      area.
+  - "Fix" sorts out most problems itself. You can also name any corner,
+    move the start line (the pits go with it), reverse the direction,
+    undo and redo.
+  - Start from a random layout, or a copy of any built-in track.
+  - Pick the scenery (forest, city streets, desert, coast, autumn woods,
+    vineyards, basketball courts) and how much run-off there is.
+  - Test drive it straight away: a time trial, and Esc brings you back.
+  - Save it: it joins the track list for single races, time trials,
+    watching and the custom championship calendar.
+  - Share it as a short code. "Add a track code" on the TRACKS tab adds a
+    friend's.
+- New TRACKS tab (between MODES and GARAGE). Every track is listed:
+  - your own tracks
+  - circuits
+  - real circuits
+  - alternate layouts
+  - Random and Generated
+  Each shows:
+  - its map, with the corner numbers on it
+  - the country
+  - which way round
+  - its length
+  - every corner by name
+  - its lap records
+  Buttons: Race here, Hot lap, and Edit a copy. Your own tracks also get
+  Edit, Share and Delete.
+- Corner names: every corner on every track has a number and a name.
+  - The real circuits use their real names, placed from OpenStreetMap:
+    La Source, Eau Rouge – Raidillon, Parabolica, Copse, Maggotts,
+    Druids, Hell Corner, Murray's Corner, and many more.
+  - Monte Carlo, Suzuka and Jeddah have their famous ones.
+  - The others get made-up names to suit the scenery (Oak Hairpin,
+    Mirage Esses, Neon Bend...).
+  - The name shows as you arrive at each corner.
+  - The commentators say where things happened: "Tia passes Cody into
+    Druids", "Billy spins at Stowe", "…on the Hangar Straight".
+  - Options > HUD > Corner names: show or hide them, and choose the name,
+    the turn number, or both. Tracks with no famous corners can have
+    turn numbers instead of made-up names.
+  - Options > Commentary: corner names in the commentary on or off.
+- Fixed: choosing the Random track stopped the race from starting (v65).
+
+v65 — 2026-09-27 — versions\v65_2026-09-27_alt-layouts-friend-ghosts.html
+-------------------------------------------------------------------------
+- Alternate layouts: five more real circuits, built from OpenStreetMap the
+  same way as Brands Hatch and Bathurst: Bahrain Outer (3.5 km, the 2020
+  Sakhir GP layout), Bahrain Endurance (6.3 km), Brands Hatch Indy (1.9 km),
+  Silverstone National (2.6 km) and Silverstone International (3 km). Each
+  has its own pit lane where the real one is, and both directions work.
+  Rules > Tracks > Alternate layouts turns them off. When they're off they
+  aren't in the track list, Random, championships or careers.
+- Friends' ghosts, several at once: every ghost code you add is kept. In
+  time trial, all your friends' ghosts on that track race with you together
+  (up to 8), each in its own colour with its name over it. They also show
+  on the minimap. A board top left shows your best lap among their times.
+  Beat one and it says so.
+  - Records > Ghosts lists them all: switch each on or off, remove it, or
+    add a code. G on the Race tab still adds one.
+  - A newer lap from the same friend replaces their old one.
+- New Options page, Time trial:
+  - Your ghost: off, this session's best, or your best-ever lap there.
+  - Friends' ghosts on or off, and how many race at once.
+  - How see-through ghosts are, their names, and the ghost board.
+- The custom championship calendar is now in two columns, so all 23 tracks
+  fit on screen.
+- The track card now says clockwise or anticlockwise correctly. Circuits
+  with their pits on the outside (Spa, Bahrain, Brands Hatch) showed the
+  wrong way round.
+
+v64 — 2026-09-27 — versions\v64_2026-09-27_strategy-calls-hot-lap-medals.html
+-----------------------------------------------------------------------------
+- Strategy calls (Options > Commentary): your engineer works out a race plan
+  at the start ("one stop, around lap 4") and calls it as you go: the pit
+  window opening (with the tyres ready for you), a chance to undercut the
+  car ahead ("Box now for the undercut on Tia?"), and on "Every call" also
+  defending from a car behind on fresher tyres and saving your tyres when
+  they have to last. Heard on the team radio, and always in the ticker.
+- Hot laps (MODES tab): a flying lap of every track, all 18, with gold,
+  silver and bronze times worked out from the AI's own pace there. As many
+  tries as you like on a dry track, track limits on; each medal is yours
+  the moment you beat its time (Esc when you're done). The targets show
+  once you've been out. New achievement: Golden laps (gold on every one).
+- The MODES list scrolls (mouse wheel), now that there's a lot in it.
+
+v63 — 2026-09-27 — versions\v63_2026-09-27_give-back-places-undercut-tracker.html
+---------------------------------------------------------------------------------
+- Give the place back (Rules > Penalties > Track limits): pass someone with
+  your wheels off the track and you have 20 seconds to let them back past,
+  or it's a penalty (5 seconds, or a drive-through; or keep the place, if
+  you switch the rule off). A notice counts it down and your engineer tells
+  you. The AI always hand their places back.
+- Undercut tracker (Options > HUD > Strategy): when the car just ahead of
+  you or just behind (within 8 seconds) pits, a panel shows, live, where
+  you'd come out against it after your own stop (red: behind, green: ahead)
+  as its fresh tyres go to work, and your engineer tells you whether to
+  push or to box.
+- Fixed: your overtakes got a second, generic commentary line.
+
+v62 — 2026-09-27 — versions\v62_2026-09-27_red-flags-safety-car-restarts.html
+-----------------------------------------------------------------------------
+- Red flags (Rules > Flags & safety): a huge crash (two wrecks at once, or
+  any wreck if you choose) stops the race. Everyone slows right down, then
+  the cars are lined up on the grid in the order they were in when the
+  flag came out (lapped cars still lapped); the session is suspended for a
+  few seconds (with fresh tyres and repairs for everyone, if the rules
+  allow); then a restart: a standing start with the lights, or a rolling
+  start behind the pace car. The laps already done stand; the lap it
+  stopped on is run again.
+- Safety car restarts: the leader now controls the restart. Once the safety
+  car pits, the leader sets the pace and picks the moment to go (the AI
+  somewhere in the last stretch, trying to catch the pack napping; you, by
+  putting your foot down near the line), the rest react a moment later, and
+  nobody passes before the line. (Or choose racing as the safety car pits,
+  as before.)
+- The running order is now worked out from each car's exact position, so
+  two cars side by side are always in the right order.
+
+v61 — 2026-09-27 — versions\v61_2026-09-27_stewards-drive-through-pit-lane-penalties.html
+-----------------------------------------------------------------------------------------
+- The stewards (Rules > Penalties > Collisions): every hard hit is looked
+  at, and the car to blame (the one behind, or the one that moved across)
+  gets a penalty: 5 or 10 seconds, a drive-through or a 10-second stop-go
+  (or none). Choose how strict they are, whether you can be penalised, and
+  how many laps you have to serve a drive-through or stop-go (not served in
+  time: 30 seconds instead). The AI go and serve theirs; you turn into the
+  pit lane and the autopilot does it (a drive-through goes straight
+  through; a stop-go stands for ten seconds and nothing is touched). A
+  notice counts down the laps you have left.
+- Pit lane speeding: choose an automatic pit limiter, or press it yourself
+  (L) before the pit lane speed line; forget it and you're speeding. The
+  odd AI driver forgets theirs too. Speeding brings a penalty of your
+  choice.
+- Unsafe release: the crew waits for a gap before sending a car out of its
+  box, or (if you choose) they can get it wrong and release it into the
+  path of another car, for a penalty.
+
+v60 — 2026-09-27 — versions\v60_2026-09-27_podium-ceremony-full-course-yellow.html
+----------------------------------------------------------------------------------
+- Podium ceremony: the top three's cars parked in front of the podium, the
+  drivers walking up onto it, trophies raised to a brass fanfare with a
+  timpani roll, then champagne spraying everywhere, confetti and the
+  photographers' flashes, with the names and times. It plays by itself when
+  you finish in the top three (or after every race, or only from the new 🏆
+  Podium button on the results: Options > HUD > Podium). Click or Enter
+  carries on.
+- Full course yellow (Rules > Flags & safety): after an incident, instead of
+  the safety car, every car slows to a set speed (80, 110 or 140 km/h)
+  wherever it is, with no overtaking (passing someone is a 5-second
+  penalty), until the marshals have cleared it; then a five-second
+  countdown and the green flag. Choose what incidents bring: the safety car,
+  a full course yellow, the safety car only for big crashes (a full course
+  yellow for a car stopped on the track), or just yellow flags.
+
+v59 — 2026-09-27 — versions\v59_2026-09-27_livery-editor-tv-graphics.html
+-------------------------------------------------------------------------
+- Livery editor (Garage > 🎨 Livery editor): pick your main and second
+  colours from a palette of 24, or any colour at all with your computer's
+  colour picker; choose from 14 patterns (the stripes, chevrons, a diagonal
+  sash, flanks, a fade, pinstripes, hoops, a chequered band...) shown on
+  little cars in your colours; a number style (roundel, big number, or none)
+  and its colour; and sponsor decals on the nose and down the sides
+  (including your own name). A big preview turns as you go, and Random
+  throws one together.
+- TV graphics (Options > HUD): before a standing start, a broadcast-style
+  intro card (the round, the track and its country, the laps, the weather
+  and air temperature, your tyres) and the starting grid read out, with
+  team names, while the camera shows the grid (Enter skips it). During the
+  race, an "interval" banner when the car you're watching is right behind
+  another, and pop-ups for every new fastest lap and for pit stops (with the
+  stop time and the tyres fitted). Each can be switched off.
+- Real circuits show their country on the track card.
+
+v58 — 2026-09-27 — versions\v58_2026-09-27_teams-team-orders-rivals.html
+------------------------------------------------------------------------
+- Teams (Rules > Teams & rivals): drivers race in teams of two, and you get
+  an AI teammate (a friend, when one's racing), announced at the start.
+  Teammates share a pit box, don't dive up the inside of each other or block
+  each other, and a coloured mark in the timing tower shows who's with whom.
+  Touching your teammate gets a telling-off. In a championship the teams
+  stay together all season. Name your team in Rules > Teams & rivals.
+- Team orders: when teammates are nose to tail, the team can swap them. You
+  lead the team (your teammate moves over and lets you by), the faster one
+  goes ahead, or your teammate leads (you're asked on the radio to let them
+  by: it's up to you). Or off.
+- Your rival: in a championship or career, one driver about as quick as you
+  (usually a friend) is your rival for the season. They push harder
+  whenever they're near you, have something to say before each race and
+  after it (depending on who won, and whether you touched), and the
+  head-to-head score is kept all season and shown on the results. A ⚔ marks
+  them in the timing tower. Can be off, on in championships and careers, or
+  on in every race.
+
+v57 — 2026-09-27 — versions\v57_2026-09-27_tyre-compounds-temperature-quali-outlap.html
+---------------------------------------------------------------------------------------
+- Tyre compounds (Rules > Tyres & pits; off, dry only, or all): Soft (the
+  most grip, but it wears fastest and overheats soonest), Medium, Hard
+  (lasts, but is slow to warm up), Intermediates for a damp track and Wets
+  for heavy rain. Slicks slide badly in the wet, and rain tyres overheat and
+  wear out on a dry track. The AI plan their own strategies (soft-hard,
+  medium-hard, three stops...). Choose your starting tyres in the Garage
+  (or the pause menu's Car setup), and at a pit stop press T for the next
+  set (otherwise your engineer picks). The timing tower shows everyone's
+  compound; the speedometer shows yours.
+- Optional F1 rule: use two different dry compounds in a dry race, or it's
+  a 10-second penalty (the AI always plan for it).
+- Rain and the AI: by default the AI still never stop with 40% or more tyre
+  left, even when it starts to rain (they stay out on slicks until their
+  tyres are worn). A new option lets them stop early for rain tyres.
+- Tyre temperature: tyres grip best in their window. Cold tyres slide (out
+  of the pits, at the start without tyre blankets, a little after a safety
+  car) and overheated ones (sliding about, a hot day) lose grip and wear
+  faster. The speedometer shows the temperature: blue cold, green right,
+  red overheating. Your engineer warns you. Options: temperature on/off,
+  and tyre blankets on/off.
+- Qualifying from the pits: you start in your pit box, the autopilot drives
+  you out, and an untimed out-lap warms the tyres before your flying laps.
+  Choose how many flying laps (1-5), or start on the grid as before.
+- Laps in time trial and qualifying are now timed from the line (the run to
+  it no longer counts).
+
+v56 — 2026-09-27 — versions\v56_2026-09-27_car-setup-real-circuits.html
+-----------------------------------------------------------------------
+- SIX REAL CIRCUITS, made from real map data (the track card says where
+  from): Spa-Francorchamps (La Source, Eau Rouge, Kemmel, Pouhon,
+  Blanchimont), Monza (the long straights and chicanes, the Parabolica),
+  Silverstone (Copse, Maggotts, Becketts, Stowe, Club), the Nürburgring GP,
+  Brands Hatch GP (Paddock Hill, Druids, the loop out to Westfield and
+  Dingle Dell) and Bathurst's Mount Panorama (up the Mountain Straight,
+  across the top, down Conrod), all at the right length, each with its own
+  scenery. The tightest hairpins are eased a little, and any two stretches
+  of track that ran too close together are nudged apart, so they race well.
+  Short pit straights (Spa, Brands Hatch...) get a shorter pit lane.
+- Car setup (the Garage, and the pause menu): rear wing, gearing, brake bias
+  and suspension, five steps each, kept for each track (or copied to every
+  track), with presets (Balanced, Street circuit, High speed, Wet). Each is
+  a real trade: more wing grips and turns in harder but is slower on the
+  straights; short gears pull harder but top out sooner; brake bias to the
+  rear turns the car in on the brakes (and can snap it round), to the front
+  it runs wide; stiff springs sharpen the car but bumps and kerbs kick it
+  about. The Garage shows what your setup changes. Changes made before the
+  start (or in practice) apply straight away. Rules > Cars can switch
+  setups off for everyone.
+- Fixed: a pit lane's wall or garages could end up across a nearby stretch
+  of track (they now always give way to the track); a car stopped in its
+  box could be missed by the crew on some pit lanes; the game could stop
+  drawing if the window was shrunk to nothing; and if the game ever fails
+  to load it now says so instead of showing a blank screen.
+
+v55 — 2026-09-27 — versions\v55_2026-09-27_daily-challenge-career-mode.html
+---------------------------------------------------------------------------
+- Daily challenge (MODES tab, at the top): a new challenge every day at
+  midnight, the same for everyone (it's made up from the date): a track and
+  layout, the weather, a car, and either a hot lap (your best of three laps,
+  track limits on) or a 3-lap race. Medals, your best result today, a streak
+  for medals on days in a row, a countdown to the next one, and Share, which
+  copies your result as a line of text to send. In an online league your
+  daily result goes up too, and the MODES tab shows your friends' results.
+- CAREER (new tab): start in the Club Cup in a tired old car and work your
+  way up: GT Challenge, GT3 Masters, then World Endurance (10-minute races
+  into the night with fuel stops). Each series has its own speed of car,
+  grid size, AI level and race length. Each season is a championship with
+  the same rivals all year (grudges carry over). Prize money for every
+  finishing position, bonuses for pole, fastest lap and a clean race, and a
+  purse for the top three in the championship, who are offered promotion.
+- Spend the money on upgrades, five levels each: Engine (top speed and
+  acceleration), Brakes (brake later), Aero (more grip, sharper turn-in) and
+  Tyres & suspension (less tyre wear, more grip). They really change how
+  your car drives, shown as bars against the series car.
+- Career races use the series' settings and put yours back afterwards; they
+  autosave like any race, and the career has its own save (it doesn't touch
+  a championship you have on the go).
+- New achievements: Every day, Pro driver, Title winner, Top of the ladder.
+
+v54 — 2026-09-27 — versions\v54_2026-09-27_racing-line-driving-school.html
+--------------------------------------------------------------------------
+- Racing-line assist (Options > Assists): the line to take, painted on the
+  track ahead of you: wide into a corner, clip the apex, wide out (worked
+  out for every track), with the speed you can carry through each corner.
+  Choose just the braking zones, the full line (green flat out, yellow
+  corners, red braking), or the line coloured for your speed, which turns
+  red exactly where you need to brake at the speed you're doing.
+  Auto-accelerate has moved to the same page.
+- New MODES tab, with the Driving school: eight short lessons, each with a
+  goal and gold, silver and bronze medals. First laps, Braking points
+  (Monte Carlo, no touching the walls), The racing line (a lap inside the
+  white lines), Overtaking (start last against five drivers), Pit stops,
+  In the wet, The start (react to the lights), and Night driving. Pick one
+  to see its goal, medals and tips; Enter moves on to the next lesson. A
+  lesson uses its own settings and puts yours back afterwards. Your best
+  medal shows by each lesson, and the lap-time targets once you've tried.
+- New achievement: Graduate (a medal in every lesson).
+
+v53 — 2026-09-27 — versions\v53_2026-09-27_performance-mode-key-bindings.html
+-----------------------------------------------------------------------------
+- Performance mode (Options > Graphics): a Quality setting (Low, Medium,
+  High) that sets every effect at once, plus a switch for each: night
+  lighting (full or simple), smoke / dust / spray (off, some, lots), skid
+  marks, animated crowds, heat haze, the wet track, how heavy the rain is
+  drawn, blowing sand, fireworks and debris. A frame rate limit (60 or 30
+  fps) for slow computers and phone batteries. Auto quality turns the
+  effects down a notch by itself if a race starts running slowly. Phones
+  and tablets start on Medium.
+- Custom keys (Options > Controls > Keyboard): every key used while driving
+  or watching can be changed, with two keys each (a main and a spare): click
+  a row, then press the key. W A S D now work as spares for driving, and a
+  key already in use moves over (with a note saying so). The controls help
+  (H) shows your keys; the gamepad and touch buttons follow them too.
+
+v52 — 2026-09-27 — versions\v52_2026-09-27_autosave-error-reports.html
+----------------------------------------------------------------------
+- Autosave: a race in progress is saved every 10 seconds, and whenever you
+  switch away or close the page. The RACE tab then offers "Resume your
+  race" (with the track, your place, the lap and when), in place of your
+  driver card, and ✕ bins it. Everything comes back: every car, the safety
+  car, wrecks and recovery trucks, the weather and a wet track, penalties.
+  It resumes paused, so you can get ready. A finished race (or starting a
+  new one) clears it. Options > System: every 10 or 30 seconds, or off.
+- Error reports: if the game ever hits an error it now says so instead of
+  freezing, and keeps running: carry on, go back to the menu, reload, or
+  copy a report to send. Options > System can hide them.
+- The version number shows in the bottom corner of the menu.
+
+v51 — 2026-09-27 — versions\v51_2026-09-27_gamepad-touch-track-limits.html
+--------------------------------------------------------------------------
+- Gamepad support (Xbox / PlayStation layout): RT or A accelerates, LT or B
+  brakes, the left stick or the d-pad steers, all analogue (a little
+  trigger is a little throttle, a little stick a little steering). Start
+  pauses, View / Select changes the camera, Y takes a photo. In the menus:
+  the d-pad or stick moves, A picks, B goes back, LB / RB switch tabs. It
+  rumbles on hits and buzzes over the kerbs.
+- Touch controls for phones and tablets: pedals, plus steering buttons, a
+  steering slider, or tilting the device like a wheel. They appear once you
+  touch the screen; the speedometer moves to the middle to make room. Taps
+  work as clicks everywhere else.
+- New Options > Controls page: gamepad on/off, stick deadzone, steering
+  response, vibration, touch controls (auto / always / never), touch
+  steering type, tilt sensitivity and direction, button size, left-handed
+  layout, and Auto-accelerate (the car accelerates by itself; you steer and
+  brake).
+- Track limits (Rules > Penalties): all four wheels over the white line is
+  a strike, and so is cutting a corner. After the warnings (the last one
+  with the black-and-white flag) each strike is a time penalty, added to
+  your race time: the results, podium and points are worked out with it,
+  and the timing tower shows a penalty still to come. In qualifying and time
+  trial a lap with a strike is deleted (it doesn't count for the grid, the
+  records or your ghost). Adjustable: off / warnings only / penalties, how
+  many warnings, 3, 5 or 10 seconds, corner cutting as an instant penalty,
+  deleted laps in races too, and whether the AI get them.
+
+v50 — 2026-09-27 — versions\v50_2026-09-27_tabbed-menu-options-online-league.html
+---------------------------------------------------------------------------------
+- New main menu, in tabs: RACE (set up a race and start it), GARAGE (your
+  name, number, car, colour and livery, with a big picture of your car and
+  its Balance of Performance), RULES, OPTIONS and RECORDS. Click a tab, or
+  Tab / Shift+Tab.
+- OPTIONS (replaces the old ⚙ screen): pages for Graphics, Sound,
+  Commentary, HUD, Camera and Online. New: show or hide each part of the
+  HUD (timing tower, minimap, speedometer, ticker, sector times, live delta,
+  driving style icons, name tags), and camera zoom, zoom out at speed, look
+  ahead and camera shake. The pause menu has Options too, for mid-race
+  changes. Every option has a line of help under the list.
+- RULES: every rule in one place, with presets (Arcade, Standard, Realistic)
+  that set them all at once; the RACE tab's Rules row picks a preset too.
+  It fills up as the new rules arrive.
+- RECORDS: your career stats, the achievements, and a new Leaderboard.
+- Ready for GitHub Pages: index.html sends visitors straight to the game,
+  README.md has the steps to put it online, and Options > Online > Game link
+  copies the link for your friends.
+- Online league (optional): a leaderboard shared with your friends through a
+  free JSON bin at npoint.io (make one, paste its ID in Options > Online, and
+  give your friends the same ID). Everyone's best lap on every track, sent
+  after each race; Records > Leaderboard shows it.
+
+v49 — 2026-09-26 — versions\v49_2026-09-26_photo-mode-terrain-marina-nights.html
+-------------------------------------------------------------------------------------
+- NEW TRACK: Marina Nights, a street circuit round a city on the water,
+  always raced at night under floodlights: square corners through dark glass
+  towers edged in neon (pink, cyan, violet, gold) that glow in the dark, a
+  tunnel under a building on the top straight (the roof turns see-through
+  while the car you're watching is inside, lit by orange tunnel lights), and
+  a marina with yachts and a big wheel in the middle. Choose rain for a wet
+  night race.
+- Photo mode (O, or the pause menu): the race freezes and the HUD goes. Move
+  the camera by dragging or with the arrows, zoom with the wheel or + −, turn
+  it with Q / E, pick a look with 1-5 (normal, vivid, black & white, vintage,
+  cinematic), and Enter saves the shot as a PNG. Esc goes back to the race.
+- The ground has hills: hill shading (lit from the sun's side) on the hilly
+  tracks (Vineyard Hills, Maple Ridge, Harbour Point, Suzuka...).
+- Bumpy patches: a few rough, patched stretches of tarmac on every track
+  (always in the same places) that kick the car sideways at speed and jolt
+  your camera.
+
+v48 — 2026-09-26 — versions\v48_2026-09-26_replay-director-race-charts.html
+--------------------------------------------------------------------------------
+- Replay director (on by default in replays; D toggles it): the race's
+  highlights are logged as it happens (overtakes, lead changes, crashes and
+  spins, heavy contact, the finish), and the director cuts to each one just
+  before it happens, follows the closest battle in between, and drops into
+  slow motion for the finish and the big crashes, with a caption for each
+  shot. The highlights are marked along the timeline; N jumps to the next.
+  S saves a 10-second video clip of the screen (a .webm file: Chrome/Edge).
+- Race charts (G, or the Charts button on the results): your lap times
+  against the winner's (best laps marked), and everyone's position lap by lap
+  from the grid to the flag, yours highlighted.
+
+v47 — 2026-09-26 — versions\v47_2026-09-26_heat-haze-weather-radar.html
+----------------------------------------------------------------------------
+- Hot and dusty (Desert Loop, Bahrain, and desert-style generated tracks):
+  heat haze shimmers over the ground in the sun (by day only), streaks of
+  sand blow across the track on the wind (a different wind every race), and
+  there's a little dust behind every car from the sand on the road.
+- Weather radar on the minimap: when rain is on the way (Weather: Random), a
+  radar cloud drifts in on the wind, timed to reach the circuit as the shower
+  starts, with a "Rain in 30s" countdown; it sits over the track while it
+  rains and drifts away as it stops.
+
+v46 — 2026-09-26 — versions\v46_2026-09-26_wet-track-damage-visuals.html
+-----------------------------------------------------------------------------
+- Wet track: the tarmac darkens as it soaks (the grass and gravel don't), and
+  as the rain stops a dry line appears along the racing line before the rest
+  of the track dries. Cars throw rooster tails of spray off their rear tyres,
+  and at night the lights reflect off the wet track (brighter pools and
+  headlight beams).
+- Damage you can see: scuffs down the sides, then a crumpled nose and a
+  cracked windscreen, and when it's bad the rear wing is torn off (just the
+  stubs of its pylons left) and the diffuser smashed. Badly damaged cars
+  scrape sparks at speed, and a big hit leaves bits of carbon on the track
+  for a while.
+
+v45 — 2026-09-26 — versions\v45_2026-09-26_crowd-reactions-marshals.html
+-----------------------------------------------------------------------------
+- Crowd reactions: an overtake in front of a grandstand brings the whole
+  stand to its feet with flags out, and if the camera is close you hear the
+  cheer (one at a time, so it never becomes a constant roar). Fireworks
+  over the main grandstand when the winner takes the flag, with booms,
+  crackles and a big cheer.
+- Marshal posts round the circuit (two marshals in orange at each), waving
+  the right flag at the right time: green as the race starts, yellow on the
+  approach to an incident (and everywhere under the safety car), green just
+  after it, blue where a lapped car is about to be caught, and the chequered
+  flag at the line once the race is won.
+
+v44 — 2026-09-26 — versions\v44_2026-09-26_endurance-driving-styles.html
+-----------------------------------------------------------------------------
+- Endurance races (menu: Format = Endurance, Length = 10/20/30/45/60
+  minutes): a race against the clock, from daylight through a golden sunset
+  into the night with headlights on. When the time's up, the leader's lap is
+  the last, and everyone finishes the next time they cross the line. Fuel: a
+  tank lasts a stint (about 5 minutes), a full tank is a touch slower, running
+  dry leaves you limping to the pits, and refuelling adds to the stop. Tyres
+  last three times as long. The AI plan their stints around both (never
+  stopping on 40%+ tyres), your engineer warns you when fuel is low, and the
+  HUD shows the time left and a fuel gauge.
+- AI driving styles you can see: The Wall and the hotheads weave to keep a
+  quicker car behind on the straights (and the commentators notice), late
+  brakers brake later everywhere, rookies are twitchy and run wide now and
+  then, and the tyre savers take it easy on new tyres and push on old ones.
+  Each driver's style has an icon in the timing tower and on their card.
+
+v43 — 2026-09-26 — versions\v43_2026-09-26_rolling-starts-car-models.html
+------------------------------------------------------------------------------
+- Rolling starts (menu: Start = Rolling): a full formation lap from the grid,
+  two by two behind the pace car at ~140 km/h. You're speed-limited and
+  can't overtake; nobody races or touches on the formation lap. The pace car
+  peels off into the pit lane at the end of it, the leader holds the pace,
+  and the green flag drops just before the line. Lap 1 starts at the line
+  (the formation lap doesn't count). Tested with up to 30 cars: the grid order
+  holds exactly.
+- Five GT3 car models (menu: Car), each its own shape from above:
+  Ferrari-style (slim lamps, side intakes), Porsche-style (frog-eye lamps,
+  engine vents, the cabin forward), Bentley-style (quad lamps, mesh grille,
+  long and square), Mercedes-style (huge bonnet, the cabin right back, bar
+  grille) and BMW-style (square lamps, kidney grille, boxy). Balance of
+  Performance: the Bentley and Mercedes are quicker on the straights, the
+  BMW in the corners, the Porsche out of them; all within ~0.3% over a lap.
+  Every AI driver has their own car too.
+
+v42 — 2026-09-26 — versions\v42_2026-09-26_v8-sound-lighting-commentary-difficulty.html
+------------------------------------------------------------------------------------------
+- New engine sound: a GT3 twin-turbo V8 (after a Bentley Continental GT3
+  onboard). The deep loping V8 burble at low revs and a howl up to the
+  7,200 rpm redline, a "brap" at each upshift, the turbo whistle and the
+  blow-off "pssht", crackles and pops off the throttle, a bang changing down,
+  exhaust roar and straight-cut gear whine. (Pitched down an octave after the
+  first go was too shrill.)
+- Sound settings (the cog on the menu): Engine, Effects and Music volume, and
+  "Rev it" to hear the engine on its own.
+- Commentary overhaul: it now picks the best voice your browser has (Edge's
+  "Natural" Microsoft voices are by far the best; in Chrome, the Google
+  voices), a co-host in a different voice reacts to the calls and does the
+  analysis in the quiet bits, big moments are called faster and higher, news
+  is queued instead of dropped. Settings: Commentary (Text only / One voice /
+  With co-host), Voice (pick any installed voice; you hear a sample), and...
+- Team radio: your engineer in a third voice, with a radio click: the gaps
+  either side every other lap, "box, box" when the tyres are gone, damage
+  warnings, rain on the way, and "good stop, push now" after a pit stop.
+- AI difficulty rebalanced. The AI on Bahrain was far too quick: the Hard
+  boost to cornering was the same everywhere, so a track with lots of corners
+  (Bahrain) made them superhuman. Now Hard and Expert are worked out for each
+  track (and direction): Hard's fastest driver laps about 6.5% quicker than
+  the AI's natural pace (roughly your pace), Expert about 10% quicker. A new
+  MEDIUM level (the old Hard) sits between Normal and Hard. Your saved
+  "Hard" stays Hard.
+- Lighting: new Sunset (golden low sun from one side, warm grade, the far side
+  in shade, the lights just coming on) and Dawn (cool and pale with a pink
+  sunrise glow and a little haze), instead of the muddy dark overlays. Night:
+  proper light pools and headlight beams with glowing headlamps and tail
+  lights; warm sodium street lamps, and Bahrain is floodlit (white LED
+  floodlights down both sides of the track).
+- Smoother motion: frames are now drawn between the game's 60 steps a second,
+  so cars move smoothly on 120/144 Hz screens (before, they stood still on
+  more than half the frames: that was the stutter). The track is sent to the
+  graphics card while loading, so there's no hitch on the first frame.
+- Tyre barriers are solid now (they were only painted on), and a bit softer to
+  hit than concrete. Fixed tyre walls and the steel rail folding into X shapes
+  round tight corners.
+
+v41 — 2026-09-26 — versions\v41_2026-09-26_settings-menu-engine-sound.html
+-------------------------------------------------------------------------------
+- Settings: a cog button in the top left corner of the main menu. It holds
+  Music, Speed units, Commentary and Graphics (New / Classic). Those rows
+  have moved out of the main menu. Arrow keys, Enter and Esc work too.
+  (Typing "classic" on the menu still switches the graphics as well.)
+- New engine sound: "waaah... waaaah... waaaaah". On full throttle the revs
+  climb through each gear at their own pace (longer in the higher gears), then
+  it changes up with a sharp drop in pitch and a quick cut; a wah filter opens
+  as the revs rise. Lifting and braking change down with a blip. It no longer
+  sits droning on the limiter (the v40 gearbox waited for 0.4 s per gear while
+  the car had already reached top speed). The gear display and rev lights
+  follow the same gearbox.
+- Your car no longer smokes through every corner. Your car always drifts a
+  little in a normal corner (much more than the AI's), so smoke, skid marks
+  and the tyre squeal now only start well beyond that; and braking only locks
+  the tyres (with smoke) if you're also turning hard.
+
+v40 — 2026-09-26 — versions\v40_2026-09-26_bahrain-city-liveries-expert-ai.html
+-------------------------------------------------------------------------------------
+- NEW TRACK: Bahrain (Sakhir), to scale. Traced pixel by pixel from the
+  official map: 5.41 km (the real one is 5.412), all 15 turns, the pits on
+  the outside of the main straight like the real thing. The one liberty: the
+  middle of the T10-T11 straight sits ~17 m lower, because the game's track is
+  much wider than a real one and the T8-T9 leg needed the room. Where stretches
+  run close together the run-off stops at a barrier, so there's no cutting
+  across the infield. Paved beige run-off with "Bahrain" painted at Turn 1,
+  the blue mosaic between T7 and T12, the old outer circuit and endurance loop
+  as disused roads, rows of planted trees, the Sakhir tower and the paddock.
+- AI speed: Hard is now about 1 second a lap quicker (it corners faster,
+  brakes later, turns in harder), and there's a new level above it, EXPERT
+  (another ~0.5 s, and a touch more top speed). Easy and Normal are unchanged.
+  They also back off sooner when closing fast on a car ahead. Tested on every
+  track both ways: no running wide.
+- AI liveries: 9 new designs just for the AI (chevrons, two-colour flanks,
+  a sash, a pinstriped band, a fade, triple pinstripes, contrast nose and
+  tail, a chequered bonnet band, hoops), each with a second colour. Every
+  driver keeps their own.
+- City tracks look like cities: Downtown, Monte Carlo and Jeddah get a street
+  grid with lane markings and zebra crossings, kerbed pavements with street
+  trees (palms by the sea), blocks of buildings with roof plant, water tanks,
+  gardens, pools and helipads, plus parks and car parks. Monte Carlo has
+  terracotta roofs; Jeddah glass towers.
+- New medical car (an estate in green and yellow battenburg, blue lights, a
+  cross on the roof), safety car (silver, amber light bar) and recovery
+  truck (a flatbed with a winch, the wreck strapped down).
+- Art fixes: kerbs follow the corner smoothly; gravel traps are one smooth
+  sweep round each corner instead of stamped circles; proper tyre walls (two
+  staggered rows packed against a steel guardrail, belted together, some
+  painted red and white) and Armco along the barriers.
+- The grid is evenly spaced (every slot 30 px apart), and the painted boxes
+  are exactly where the cars line up.
+- Gearbox: 6 gears, short at the bottom and longer at the top, and an
+  upshift takes a moment (about 0.4 s) instead of rattling through the box.
+  The rev lights flash on the limiter.
+- Elimination races have no tyre wear. The pits are still open for repairs.
+
+v39 — 2026-09-26 — versions\v39_2026-09-26_gt3-cars-art-remake.html
+-------------------------------------------------------------------------
+- New cars: GT3 racers (it's a closed car with headlights, after all).
+  A long bonnet with louvres, swept headlights, a splitter, wide front and
+  rear arches with the tyres peeking out, the cabin set well back (race
+  number on the roof), door mirrors, a big rear wing with endplates, and
+  tail lights that glow when braking. Liveries and numbers carry over; the
+  front wheels still steer. Each car is painted once and reused, so a
+  60-car field is quicker to draw than the old cars were.
+- The safety car and the medical car are drawn as road cars.
+- Full art remake of the tracks and scenery:
+  - Textured tarmac with a rubbered-in racing line and skid marks into the
+    tight corners; red and white kerb blocks; painted grid boxes.
+  - Mown stripes on grass run-off; pebbly gravel traps; soft light and dark
+    patches across the land.
+  - Tyre walls on the outside of the fast bends; advertising boards along
+    the barriers on the straights.
+  - Trees with lumpy, lit canopies and proper shadows; buildings, pit
+    garages and grandstands with long shadows and shaded roofs; tiled
+    farmhouse roofs; craggy desert rocks.
+  - Deeper, shaded water with foam along the shore (the lagoon and the sea).
+- Secret setting: type "classic" on the menu for the ORIGINAL art (the old
+  flat tracks and cars). Type it again to switch back. It's remembered.
+- Fixes: lamp posts no longer stand in the sea; the pit autopilot could
+  hand the car back pointing across the track (it now rejoins from the end
+  of the pit wall, takes any corner after the pit exit at a speed your car
+  can manage, and only hands back once you're lined up; tested on every
+  track both ways and 12 generated ones: no wall hits).
+
+v38 — 2026-09-26 — versions\v38_2026-09-26_punctures-pit-autopilot-numbers.html
+-----------------------------------------------------------------------------------
+- Pit autopilot: turn into the pit lane and the car drives itself to YOUR
+  box (outlined in yellow), stops for the crew, and hands back at the pit
+  exit. (Nothing to fix? It drives straight through.) You can no longer
+  stop in any old box.
+- Pit boxes and garage doors are painted in the colours of the drivers who
+  use them (shared boxes are split between their drivers' colours).
+- Tyres: worn tyres now cost real speed, and it gets steeper the more they
+  wear. Top/corner speed: -3.5% at 50%, -8% at 25%, -11% at 10%.
+  Acceleration: -7.5% / -11% / -13.5%. Your grip: -22% / -34% / -40%.
+  At 0% it's a PUNCTURE: about 100 km/h flat out, half the acceleration,
+  sparks off the rim, until you pit. The AI with a puncture pit at once.
+- The AI pit in elimination races too now.
+- Speed units: km/h or mph ("Speed units" in the menu, the pause menu, or
+  click the speedometer). Track lengths and your stats follow it.
+- Pressing H mid-race pauses the game while the controls are up.
+- Commentary stops once the results are up (no more contact reports after
+  the flag).
+- The commentator reads out a generated track's name, not its seed.
+- The panels down the left of the screen are slimmer (times 262 → 214px,
+  timing tower 226 → 196px, or 262 → 226 with tyre wear on).
+- The minimap starts small.
+- AI drivers have race numbers now, on the same roundel as yours (and on
+  the podium, in replays, and on the spectator driver card). Each driver
+  keeps theirs for good; nobody ever has your number (if you pick one of
+  theirs, they switch to a spare). Tia is #2, Cody #33, Billy #69, Ryan
+  #75, Julian #51.
+- No safety car in elimination races (yellow flags only).
+- Generated tracks: the start straight and pits can now be anywhere, facing
+  any way, either way round (each layout is turned to a random angle and
+  sometimes mirrored; a seed still always makes the same track). Note:
+  seeds from v37 now make differently-oriented tracks.
+- Removed the TV helicopter (its shadow, the night searchlight, and the
+  Helicopter camera).
+- Recovery trucks and the medical car keep to the run-off and never drive
+  onto the track: the truck parks just off the edge and lifts a wreck on
+  the track across onto its flatbed. They're drawn under the cars.
+- Fix: cars could stop dead behind a wreck and block the whole queue (under
+  the safety car especially). The AI now spots wrecks sooner, picks the
+  side with room (never squeezing between a wreck and the wall), commits
+  to it, and creeps round instead of stopping.
+
+v37 — 2026-09-26 — versions\v37_2026-09-26_generated-tracks-music.html
+-------------------------------------------------------------------------
+- Generated tracks: pick "Generated" at the end of the Track list for a
+  brand-new circuit, with its own name ("Coralvale Circuit") and scenery.
+  Every one is checked like a real layout: about 4.8 km, at least 7 corners
+  with some proper tight ones (no ovals), no stretches close enough for
+  their run-offs to touch, and a straight long enough for the pits.
+  "🎲 New" (or N) rolls another. Each has a seed number: the same seed
+  always makes the same track, so tell a friend yours and they can type it
+  in with "# Seed". Lap records are kept per track. A championship on
+  Generated gets a brand-new track every round (saved, so resuming works).
+  Works in reverse and with every race format. (Ghost codes stay for the
+  built-in tracks: share the seed instead.)
+- Generated music: the menu has its own tune, and every track has one of
+  its own, made up from its name (key, scale, chords, speed and patterns),
+  played live by little synths: drums, bass, a chord pad, an arpeggio and a
+  lead. It builds up through 8-bar sections, holds back to just the pad
+  while the start lights come on, kicks in at GO, and lifts for the final
+  lap. New "Music" option: Off / Menu only / On (also in the pause menu);
+  M mutes everything.
+
+v36 — 2026-09-26 — versions\v36_2026-09-26_suzuka-stats-achievements.html
+-----------------------------------------------------------------------------
+- New track: Suzuka, a figure of eight (the 10th track). The main straight,
+  the first-corner complex, the Esses, Dunlop and Degner, then under the
+  bridge, round the hairpin and the long Spoon curve, and back over the
+  bridge along the back straight into 130R, the chicane and the last curve.
+  5.2 km, 11 corners. Japanese parkland with cherry blossom, maples and
+  pines, and a little funfair on the infield with a turning Ferris wheel
+  (seen from above: its round shadow sweeps the ground), a carousel and
+  food stalls. The menu calls it a "figure of eight". Works in reverse too.
+- Stats and achievements: the game now keeps your career stats in this
+  browser (races, wins, podiums, poles, fastest laps, championships, sprint
+  and elimination wins, laps, distance, overtakes, best reaction, lap
+  records, cars written off, tracks raced) and has 33 achievements to
+  unlock, from "Winner" and "Hat-trick" to "Grand slam" (pole, win and
+  fastest lap), "Knockout king", "Total domination", "Globetrotter" (win on
+  every track), "Too eager" (jump the start) and "Write-off". A trophy
+  pops up with a chime when you unlock one. See them all with the 🏆
+  button on the menu, or press A.
+
+v35 — 2026-09-26 — versions\v35_2026-09-26_recovery-trucks-medical-car-tv-helicopter.html
+--------------------------------------------------------------------------------------------
+- Recovery trucks and the medical car: after a big crash the medical car
+  (white, green band, flashing blue lights) drives up the edge of the track
+  and parks by the wreck; the driver climbs out and walks over ("Tia is out
+  of the car and okay"). The marshals put the fire out, then a recovery
+  truck arrives, lifts the wreck onto its flatbed and drives it away. After
+  an engine failure the driver climbs out and walks to the barrier, and a
+  truck collects the car. (Wrecks used to just vanish after 12 seconds.)
+  The commentator calls the medical car too.
+- TV helicopter: its shadow follows the race leader round, thrown by the sun
+  (long shadows at sunset and dawn). At night it shines a searchlight on the
+  leader instead; in rain and fog it stays on the ground. Spectators get a
+  new "Helicopter" camera: the view from above the leader.
+
+v34 — 2026-09-26 — versions\v34_2026-09-26_knockout-quali-sprints-elimination.html
+-------------------------------------------------------------------------------------
+- Knockout qualifying: "Qualifying" is now Off / One session / Knockout
+  Q1–Q3. Like F1: everyone runs Q1, the slowest drop out, the rest go to Q2,
+  then the top 10 (at most) fight for pole in Q3. With 20 cars it's exactly
+  F1's 20 → 15 → 10; smaller and bigger fields scale. You drive each
+  session you survive (2 laps each; Enter ends it early). The results show
+  the cut line, who's out, and how you got on ("You're through to Q2!").
+  The grid is Q3's order, then Q2's knockouts, then Q1's. Spectators see
+  each session in turn.
+- Sprint races: new "Format" option: Grand Prix / Sprint + Grand Prix /
+  Elimination. A sprint weekend runs a short sprint first (a third of the
+  laps) with the top 8 of the grid reversed, then the Grand Prix from the
+  normal qualifying grid. In a championship the sprint pays 8-7-6-5-4-3-2-1
+  to its top 8, added in with the Grand Prix points.
+- Elimination: at the end of every lap, once enough cars are across the
+  line, everyone still out on that lap is eliminated (they fade away). The
+  cuts are spread so the last car left at the end of the final lap wins.
+  The timing tower draws a red line where the drop zone starts; drivers in
+  it are marked, a banner warns you when you're in it, and the AI in the
+  drop zone push harder. No pit stops for the AI in an elimination. It
+  works in championships too (eliminated drivers score by the order they
+  went out) and the commentator calls every cut.
+- Fix: spectator results with 14-20 cars (and 41-60) no longer run off the
+  bottom of the screen.
+
+v33 — 2026-09-25 — versions\v33_2026-09-25_personalities-grudges-commentary.html
+------------------------------------------------------------------------------------
+- Driver personalities: every AI driver now has a personality for good, so
+  the same names race the same way every time: Hothead, Late braker, The
+  Wall, Rain master, Rocket starter, Smooth operator, Tyre whisperer,
+  Rookie, Veteran, Qualifying ace. Each changes something real: how often
+  they attack or block, mistakes, tyre wear, pace in the wet, reactions at
+  the start, qualifying pace. Tia is a Hothead, Cody a Late braker, Billy
+  The Wall, Ryan a Rain master and Julian a Rocket starter. The spectator
+  driver card shows it under their name.
+- Grudges: hit an AI driver hard (or bump them a few times) and they hold it
+  against you (they hold it against each other too). An angry driver attacks
+  and blocks that car, sits right on its gearbox and squeezes it. The driver
+  card shows who they're after, and the ticker calls it ("Tia is furious
+  with Cody!"). Passing them settles it ("revenge"). Hotheads stay angry
+  longer; veterans let it go. Drivers forgive more in the wet. In a
+  championship, grudges carry over to the next round.
+- Spoken commentary: a commentator reads out the race using your browser's
+  built-in voices (British English if there is one): the start, lead
+  changes, overtakes, crashes, spins, safety cars, rain, fastest laps, laps
+  to go, the final lap, the winner and the champion, plus a little chat
+  about the gaps and battles when things are quiet. Big moments cut in over
+  small ones. Turn it off with "Commentary" in the menu or pause menu; M
+  mutes it along with the sound.
+- Fix: on tall tracks (6ix7seven) the large minimap no longer covers the
+  spectator driver card.
+
+v32 — 2026-09-25 — versions\v32_2026-09-25_championship-options-save-resume.html
+------------------------------------------------------------------------------------
+- Championship options: the old Championship on/off is now "Event": Single
+  race, Championship of 3 rounds, 5 rounds, all tracks, or custom. 3/5/all
+  start at the selected track and carry on round the list (or random order
+  with a random track). Custom opens a calendar: tick the tracks you want
+  (keys or mouse), in list order; the "Calendar" button on the start card
+  reopens it.
+- Save and resume championships: a championship saves itself at the start of
+  every round and when the points are in, so quitting (Esc, "Save & quit") or
+  closing the browser doesn't lose it. The menu shows "Resume championship ·
+  round X of Y" with who's leading; the X next to it deletes the save.
+  Resuming brings back the same drivers, points, tracks and settings (your
+  name and car stay as you have them now). Starting a new championship over
+  a saved one asks you to press START a second time. A finished season is
+  cleared.
+- Fix: long menu values ("Championship · all tracks") no longer run into the
+  arrows.
+
+v31 — 2026-09-25 — versions\v31_2026-09-25_rotating-camera-sunset-dawn-fog.html
+---------------------------------------------------------------------------------
+- Rotating camera: new "Camera" option (menu, pause menu, or press C while
+  driving): Fixed (north up) or Rotating (chase). Rotating turns the world so
+  your car always points up the screen, sitting low so you see the road
+  ahead. Works when following a car in Spectate too (TV director / follow);
+  the whole-track and free cameras stay north-up. Name tags stay upright,
+  and clicking a car still picks the right one.
+- New weather: Sunset (warm, low evening light), Dawn (cool pink morning
+  light with a little mist) and Fog (thick grey everywhere except close to
+  the car you're watching; the AI ease off slightly). Random weather now
+  picks from all six.
+
+v30 — 2026-09-25 — versions\v30_2026-09-25_identity-short-ghost-codes.html
+----------------------------------------------------------------------------
+- Your identity: new "YOU" group in the menu: your name (shown everywhere
+  instead of "You": timing tower, results, podium, commentary captions, your
+  ghost), your car number (1-99, on a roundel on your car), car colour, and
+  a livery (centre stripe, twin stripes, two-tone, racing band, plain). The
+  start card shows your driver: car, name, number.
+- Shorter ghost codes: about a third of the length (a 15-20s lap is now
+  ~350-420 characters instead of ~1,000-1,200). New "MR2-" codes store how
+  the car's movement changes (tiny numbers) and are compressed; playback runs
+  along a smooth curve. Old "MR1-" codes still load. Codes also remember
+  which way round the track was (reverse layouts).
+
+v29 — 2026-09-25 — versions\v29_2026-09-25_sectors-reverse-layouts.html
+-------------------------------------------------------------------------
+- Sector times: every lap is split into 3 sectors, shown as S1 S2 S3 boxes
+  under your lap time, F1-coloured: purple = quickest of anyone this session,
+  green = your personal best, yellow = slower. The spectator driver card
+  shows the watched car's sectors too.
+- F1-style start: after the 5th light, the lights go out at a random moment
+  (0.2-2s). Be on the gas when they go out = JUMP START (held for a second).
+  Otherwise your reaction time is shown. AI drivers react at different speeds.
+- Reverse layouts: new "Layout" menu option: Normal / Reverse / Mixed (a coin
+  toss each race). Every track can be raced the other way round, with its
+  own lap records and ghosts.
+- Drivers: Tia, Cody, Billy, Ryan and Julian always race (as many as fit);
+  the rest of the grid is a random mix, the pace order is shuffled every race
+  (a championship keeps its drivers and paces all season), and every driver
+  keeps their own colour.
 
 v28 — 2026-09-25 — versions\v28_2026-09-25_menu-car-fix.html
 --------------------------------------------------------------

@@ -1,0 +1,16 @@
+{
+  "name": "Mini Racer",
+  "short_name": "Mini Racer",
+  "description": "A top-down racing game: championships, careers, ghosts and friends.",
+  "start_url": "MiniRacer.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#181a20",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
